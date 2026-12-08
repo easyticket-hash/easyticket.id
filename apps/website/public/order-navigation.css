@@ -1,0 +1,26 @@
+.nav .order-utility {
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  color: inherit;
+  opacity: .88;
+}
+.nav .order-utility:hover, .nav .order-utility:focus-visible {
+  opacity: 1;
+  text-decoration: underline;
+}
+.nav .order-utility-mobile { display: none; }
+.explore-nav-actions { display: flex; align-items: center; gap: 14px; }
+@media (max-width: 900px) {
+  .nav .nav-actions .order-utility-desktop { display: none; }
+  #mainNav.open .order-utility-mobile { display: block; }
+}
+@media (max-width: 700px) {
+  .nav .explore-nav-actions { display: none; }
+  #nav.open .order-utility-mobile { display: block; }
+}
+.nav .links .order-utility-mobile {
+  margin-top: 4px;
+  border-top: 1px solid currentColor;
+  padding-top: 9px;
+}

@@ -1,0 +1,4 @@
+# Copy to .dev.vars for LOCAL use only. Replace placeholders locally. Never commit .dev.vars.
+ADMIN_EMAIL="developer@example.invalid"
+# ADMIN_USER_ID and ADDITIONAL_ADMIN_EMAIL are optional server-side allowlist settings.
+# ETICKET_VPS_URL, ETICKET_VPS_SHARED_SECRET, RESEND_API_KEY: configure only when explicitly testing integrations.

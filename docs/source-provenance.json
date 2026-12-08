@@ -1,0 +1,10 @@
+{
+  "website": {
+    "sourceCommit": "fc6a31fd952ea31b71f98d53a5c8e6dde048ba7e",
+    "sourceVersion": 226
+  },
+  "partner-hub-uat": {
+    "sourceCommit": "7318401682a8e059b17647db0c2c5600a9aaa205",
+    "sourceVersion": 226
+  }
+}

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Cek Pesanan · EasyTicket</title>
+  <style>
+    *{box-sizing:border-box}body{margin:0;background:#f8f6fc;color:#302744;font:16px/1.6 'Poppins',sans-serif}
+    main{max-width:660px;margin:auto;padding:32px 18px}section{margin-top:22px;background:#fff;border:1px solid #e8dff1;border-radius:16px;padding:22px}
+    a{color:#5924b0;font-weight:700}h1{line-height:1.2;margin-top:0}li{padding:8px 0}
+    button{background:#eee6ff;border:0;border-radius:8px;color:#49248a;padding:10px 14px;font:inherit;cursor:pointer}
+    h2{font-size:19px}form label{display:block;font-size:13px;margin:10px 0}
+    form input{display:block;width:100%;padding:9px;border:1px solid #ded3ea;border-radius:8px;font:inherit;font-size:16px}
+    [aria-invalid="true"]{border-color:#a92135;background:#fff0f2}
+    .error{color:#a92135}.verified{color:#18703c}
+    button:disabled{opacity:.6}
+  </style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"></head>
+<body>
+  <main>
+    <a href="/">← Beranda EasyTicket</a>
+    <section>
+      <h1>Cek Pesanan</h1>
+      <p>Pesanan baru dari browser ini muncul di sini. </p>
+      <p id="emptyOrders" role="status">Belum ada pesanan tersimpan di browser ini.</p>
+      <ul id="orderHistory" hidden></ul>
+      <button id="clearOrders" type="button" hidden>Hapus riwayat dari browser ini</button>
+    </section>
+    <section>
+      <h2>Cari dengan kode pesanan</h2>
+      <form id="recoverOrder">
+        <label>Kode pesanan<input id="recoverOrderCode" placeholder="ET…" maxlength="40" required></label>
+        <label>Email pemesan<input id="recoverEmail" type="email" autocomplete="email" maxlength="180" required></label>
+        <button id="recoverSend" type="button">Kirim kode OTP</button>
+        <div id="recoverOtpPanel" hidden>
+          <label>Kode OTP<input id="recoverOtp" inputmode="numeric" autocomplete="one-time-code" maxlength="6" pattern="[0-9]{6}"></label>
+          <button type="submit">Verifikasi dan buka pesanan</button>
+        </div>
+        <p id="recoverStatus" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <script src="/order-history.js" defer></script><script src="/order-recovery.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+body {
+  background: radial-gradient(ellipse at 75% 26%, #eee2ff, transparent 39%), #faf8f5;
+}
+.layout {
+  max-width: 1000px;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 18px;
+}
+.card { padding: 22px; }
+.checkout-main h1, .method-heading, .app-heading, .summary-title {
+  font-family: "Plus Jakarta Sans", Arial, sans-serif;
+}
+.checkout-main h1 { font-size: 27px; margin: 4px 0 18px; }
+.method-heading, .summary-title { font-size: 16px; margin: 0 0 10px; }
+.qris-method {
+  border: 1px solid #ba96ff;
+  border-radius: 10px;
+  background: #f1e7ff;
+  padding: 10px 13px;
+  color: #382054;
+  font-size: 17px;
+  font-weight: 800;
+}
+.checkout-main .intro { margin: 8px 0 14px; }
+.app-heading { font-size: 12px; margin: 14px 0 6px; }
+.payment-apps {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+  padding: 0;
+  margin: 0;
+}
+.wallets { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.payment-apps li {
+  display: grid;
+  place-items: center;
+  height: 36px;
+  padding: 4px 5px;
+  background: #fff;
+  border: 1px solid #e6dcef;
+  border-radius: 7px;
+}
+.payment-apps img { display: block; max-width: 100%; max-height: 24px; object-fit: contain; }
+.qris-details { margin-top: 16px; }
+.qris-details summary { list-style: none; text-align: center; }
+.qris-details summary::-webkit-details-marker { display: none; }
+.qris-details[open] summary { background: #f1e7ff; }
+.pay-button { background: #ffda2c; color: #28163f; }
+.pay-button:hover { background: #f6ca16; }
+.summary {
+  position: relative;
+  background: linear-gradient(145deg, #ffffffd9, #eadbffd9);
+  border-color: #e0cdfa;
+  backdrop-filter: blur(12px);
+}
+.summary .place {
+  border-bottom: 1px dashed #bb9ce9;
+  padding-bottom: 16px;
+  margin-bottom: 14px;
+}
+.summary .place img { width: 94px; height: 60px; flex: none; }
+.summary .place b { font-size: 15px; }
+.order-code { color: #625173; font-size: 11px; }
+.visit { display: flex; justify-content: space-between; gap: 8px; padding: 10px 0; font-size: 12px; border-bottom: 1px solid #ded0eb; }
+.total { align-items: center; gap: 8px; }
+@media (max-width: 760px) {
+  .layout { grid-template-columns: 1fr; gap: 12px; }
+  .card { padding: 15px; }
+  .checkout-main h1 { font-size: 22px; margin-bottom: 12px; }
+  .summary .place img { width: 74px; height: 49px; }
+  .summary .place b { font-size: 14px; }
+}
+
+.order-status-link {
+  display: inline-block;
+  margin-top: 6px;
+  color: #6135bf;
+  font-size: 12px;
+  font-weight: 700;
+}

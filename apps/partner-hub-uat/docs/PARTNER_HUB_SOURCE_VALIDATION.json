@@ -1,0 +1,34 @@
+{
+  "validatedAt": "2026-11-27",
+  "count": 111,
+  "uniqueLegacyIds": 111,
+  "uniqueNormalizedNames": 111,
+  "prototypeDataMatchesV12": true,
+  "sourceFiles": [
+    {
+      "purpose": "brand",
+      "filename": "BRAND GUIDELINES EASYTICKET(20261127-062908).pdf",
+      "sha256": "a02953cc150495a6adb189e4a548e5432b86055b85c93639dce423d79f6037db"
+    },
+    {
+      "purpose": "merchant_recap",
+      "filename": "REKAP EASYTICKET.ID - ALL MERCHANT(3).pdf",
+      "sha256": "185201000abb4ffa9ee1d21a987bc32282f56a967c9ff8e1c4a63cb87650f129"
+    },
+    {
+      "purpose": "hub_prototype",
+      "filename": "EasyTicket_Partner_Hub_V1.2(1).html",
+      "sha256": "6052d05640777647cc54a9fc18732adf71d9e38301e0c9128422e0230416334a"
+    }
+  ],
+  "brand": {
+    "primary": "#8C52FF",
+    "secondary": "#FFFFFF",
+    "accent": "#FFC30E",
+    "font": "Poppins"
+  },
+  "notes": [
+    "Operational assignment starts Unassigned; historical 2025 data retained.",
+    "PDF is archival evidence. Structured records are taken from the matching attached HTML dataset."
+  ]
+}

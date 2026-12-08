@@ -1,0 +1,131 @@
+body {
+  background: #faf8f5;
+  font-size: 14px;
+}
+
+h1, h2, h3, .btn, .hero-action {
+  font-family: "Plus Jakarta Sans", Arial, sans-serif;
+}
+
+.hero {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  justify-items: end;
+  align-items: center;
+  min-height: clamp(300px, 37vw, 420px);
+  margin-top: 16px;
+  padding: 24px;
+  overflow: hidden;
+  border-radius: 22px;
+  background: #2e2049;
+}
+
+.hero-photo {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-title {
+  width: min(100%, 370px);
+  padding: 20px 25px 20px 30px;
+  border: 1px solid #ffffff66;
+  border-inline-start: 2px dashed #e0d5f7;
+  border-radius: 14px;
+  background: #241638de;
+  color: white;
+  box-shadow: 0 10px 28px #170d2833;
+  overflow-wrap: anywhere;
+}
+
+@supports (backdrop-filter: blur(12px)) or (-webkit-backdrop-filter: blur(12px)) {
+  .hero-title {
+    background: linear-gradient(135deg, #241638d9, #402866ba);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+  }
+}
+
+.hero h1 {
+  margin: 8px 0 6px;
+  font-size: clamp(21px, 2.65vw, 31px);
+  line-height: 1.18;
+  font-weight: 800;
+}
+
+.badge {
+  display: inline-block;
+  border-radius: 999px;
+  padding: 4px 8px;
+  background: #f0e5ff;
+  color: #382354;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.city { display: block; font-size: 12px; }
+.hero-action {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  margin-top: 13px;
+  padding: 0 14px;
+  border-radius: 9px;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.hero-action, .summary .btn {
+  background: #ffda2c;
+  color: #25163c;
+}
+.hero-action:hover, .summary .btn:not(:disabled):hover {
+  background: #f6cb0a;
+}
+
+.columns { gap: 18px; margin-top: 18px; }
+.card { padding: 18px; }
+.card h2 { font-size: 16px; }
+.ticket-section, #booking { scroll-margin-top: 76px; }
+.ticket { background: #fff; overflow-wrap: anywhere; }
+.ticket.is-selected { border-color: #773ced; background: #faf6ff; }
+.qty { flex: none; }
+.qty button { font: 700 16px "DM Sans", Arial, sans-serif; }
+.qty input { font: 600 13px "DM Sans", Arial, sans-serif; }
+.summary { background: linear-gradient(140deg, #fff, #f3eafa); }
+.summary-line { gap: 8px; overflow-wrap: anywhere; }
+.summary-line span:last-child { flex: none; }
+.summary-line.total { font-size: 15px; }
+.summary .btn { font-size: 12px; font-weight: 800; }
+.form { gap: 10px; }
+.form input, .form select { padding: 9px 10px; }
+.form[hidden] { display: none; }
+
+@media (max-width: 760px) {
+  .hero {
+    min-height: clamp(240px, 67vw, 345px);
+    margin-top: 9px;
+    align-items: end;
+    justify-items: stretch;
+    padding: 10px;
+    border-radius: 16px;
+  }
+  .hero-title { width: 100%; padding: 10px 12px 10px 15px; }
+  .hero h1 { font-size: clamp(17px, 5vw, 23px); margin: 5px 0 4px; }
+  .badge, .city { font-size: 10px; }
+  .hero-action { min-height: 36px; margin-top: 8px; }
+  .columns { gap: 0; margin-top: 12px; }
+  .card { padding: 13px; }
+  .card h2 { font-size: 15px; }
+  .qty button { width: 36px; height: 36px; }
+  .form input, .form select { font-size: 16px; }
+}
+
+#otpCode[aria-invalid="true"] { border-color: #ad2434; background: #fff0f2; }
+#otpCode.is-verified { border-color: #29834b; background: #eef9f0; }
+#otpCodeMessage.is-verified { color: #16713d; }

@@ -1,0 +1,12 @@
+import ts from 'typescript';
+import {readFileSync} from 'node:fs';
+import {createRequire} from 'node:module';
+import assert from 'node:assert/strict';
+const filename=new URL('../lib/catalog-reconciliation.ts',import.meta.url);const code=ts.transpileModule(readFileSync(filename,'utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,esModuleInterop:true}}).outputText;
+const mod={exports:{}};new Function('require','module','exports',code)(createRequire(filename),mod,mod.exports);const result=mod.exports.catalogReconciliation();
+assert.deepEqual(result.counts,{total:111,published:27,draft:2,candidate:19,account_only:0,missing:63});assert.equal(result.rows.length,111);assert.equal(new Set(result.rows.map(r=>r.pdfId)).size,111);assert.equal(Object.entries(result.counts).filter(([k])=>k!=='total').reduce((n,[,v])=>n+v,0),111);
+assert.deepEqual(result.production,{accounts:70,destinations:68,published:62,draft:6});
+assert.equal(result.rows.find(r=>r.name==='Keramas Park').destination.id,21);assert.equal(result.rows.find(r=>r.name==='eBikes Bali').destination.id,27);
+assert.equal(result.rows.find(r=>r.pdfId===1).state,'candidate');assert.equal(result.rows.find(r=>r.pdfId===1).destination,null);assert.equal(result.rows.find(r=>r.pdfId===35).state,'missing');
+assert.equal(result.rows.find(r=>r.name==='Bali Swing').state,'draft');assert.equal(result.rows.find(r=>r.pdfId===99).state,'candidate');
+console.log('PASS reconciliation validation',JSON.stringify({counts:result.counts,missing:result.rows.filter(r=>r.state==='missing').map(r=>r.name),draft:result.rows.filter(r=>r.state==='draft').map(r=>r.name)}));

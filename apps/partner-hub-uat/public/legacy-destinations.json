@@ -1,0 +1,466 @@
+[
+  {
+    "slug": "edupark-by-safari-lagoi-bintan",
+    "name": "Edupark By Safari Lagoi Bintan",
+    "city": "Lagoi, Bintan",
+    "category": "Wisata keluarga",
+    "startingPrice": 15000,
+    "bookingUrl": "https://eduparkbysafarilagoi.easyticket.id/",
+    "image": "/media/easyticket-tour-activity.webp"
+  },
+  {
+    "slug": "safari-lagoi-bintan",
+    "name": "Safari Lagoi Bintan",
+    "city": "Lagoi, Bintan",
+    "category": "Wisata keluarga",
+    "startingPrice": 40000,
+    "bookingUrl": "https://safarilagoi.easyticket.id/",
+    "image": "/media/easyticket-tour-activity.webp"
+  },
+  {
+    "slug": "mason-elephant-park",
+    "name": "Mason Elephant Park",
+    "city": "Bali",
+    "category": "Satwa & alam",
+    "startingPrice": 120000,
+    "bookingUrl": "https://masonelephant.easyticket.id/",
+    "image": "/media/easyticket-tour-activity.webp"
+  },
+  {
+    "slug": "mason-adventures",
+    "name": "Mason Adventures",
+    "city": "Bali",
+    "category": "Tur & aktivitas",
+    "startingPrice": 550000,
+    "bookingUrl": "https://masonadventures.easyticket.id/",
+    "image": "/media/easyticket-tour-activity.webp"
+  },
+  {
+    "slug": "sari-timbul-by-kubu-bali",
+    "name": "Sari Timbul By Kubu Bali",
+    "city": "Bali",
+    "category": "Wisata & aktivitas",
+    "startingPrice": 30000,
+    "bookingUrl": "https://saritimbul.easyticket.id/",
+    "image": "/media/easyticket-museum-explore.webp"
+  },
+  {
+    "slug": "legian-bali-tiosurf",
+    "name": "Legian Bali Tiosurf",
+    "city": "Legian, Bali",
+    "category": "Aktivitas air",
+    "startingPrice": 175000,
+    "bookingUrl": "https://tiosurf.easyticket.id/",
+    "image": "/media/easyticket-tour-activity.webp"
+  },
+  {
+    "slug": "jeep-wisata-merapi-adventure",
+    "name": "Jeep Wisata Merapi Adventure",
+    "city": "Yogyakarta",
+    "category": "Tur & aktivitas",
+    "startingPrice": 400000,
+    "bookingUrl": "https://jwmadventure.easyticket.id/",
+    "image": "/media/easyticket-tour-activity.webp"
+  },
+  {
+    "slug": "liburan-malang",
+    "name": "Liburan Malang",
+    "city": "Malang, Jawa Timur",
+    "category": "Tur & aktivitas",
+    "startingPrice": 300000,
+    "bookingUrl": "https://liburanmalang.easyticket.id/",
+    "image": "/media/easyticket-tour-activity.webp"
+  },
+  {
+    "slug": "devdan-show",
+    "name": "Devdan Show",
+    "city": "Bali",
+    "category": "Pertunjukan",
+    "startingPrice": 250000,
+    "bookingUrl": "https://devdanshow.easyticket.id/",
+    "image": "/media/easyticket-museum-explore.webp"
+  },
+  {
+    "slug": "pasirpadi-bay-waterpark",
+    "name": "Pasirpadi Bay Waterpark",
+    "city": "Pangkalpinang, Bangka Belitung",
+    "category": "Waterpark",
+    "startingPrice": 21000,
+    "bookingUrl": "https://pasirpadibay.easyticket.id/",
+    "image": "/media/easyticket-tour-activity.webp"
+  },
+  {
+    "slug": "ubud-kecak-dance",
+    "name": "Ubud Kecak Dance",
+    "city": "Ubud, Bali",
+    "category": "Budaya & pertunjukan",
+    "startingPrice": 100000,
+    "bookingUrl": "https://ubudkecak.easyticket.id/",
+    "image": "/media/easyticket-museum-explore.webp"
+  },
+  {
+    "slug": "myna-chocolate-bali",
+    "name": "Myna Chocolate Bali",
+    "city": "Bali",
+    "category": "Kuliner & edukasi",
+    "startingPrice": 150000,
+    "bookingUrl": "https://mynachocolate.easyticket.id/",
+    "image": "/media/easyticket-museum-explore.webp"
+  },
+  {
+    "slug": "upside-down-world-bali",
+    "name": "Upside Down World Bali",
+    "city": "Bali",
+    "category": "Atraksi & aktivitas",
+    "startingPrice": 50000,
+    "bookingUrl": "https://upsidedownworld.easyticket.id/",
+    "image": "/media/easyticket-tour-activity.webp"
+  },
+  {
+    "slug": "gajah-putih-bali-restaurant",
+    "name": "Gajah Putih Bali Restaurant",
+    "city": "Bali",
+    "category": "Kuliner",
+    "startingPrice": 1850000,
+    "bookingUrl": "https://gajahputih.easyticket.id/",
+    "image": "/media/easyticket-tour-activity.webp"
+  },
+  {
+    "slug": "oca-ice-skating-arena-surabaya",
+    "name": "OCA Ice Skating Arena Surabaya",
+    "city": "Surabaya, Jawa Timur",
+    "category": "Olahraga & aktivitas",
+    "startingPrice": 121000,
+    "bookingUrl": "https://ocaiceskating.easyticket.id/",
+    "image": "/media/easyticket-tour-activity.webp"
+  },
+  {
+    "slug": "msquare-ice-skating-arena-surabaya",
+    "name": "MSquare Ice Skating Arena Surabaya",
+    "city": "Surabaya, Jawa Timur",
+    "category": "Olahraga & aktivitas",
+    "startingPrice": 49500,
+    "bookingUrl": "https://msquareiceskating.easyticket.id/",
+    "image": "/media/easyticket-tour-activity.webp"
+  },
+  {
+    "slug": "medan-ice-skating-arena",
+    "name": "Medan Ice Skating Arena",
+    "city": "Medan, Sumatera Utara",
+    "category": "Olahraga & aktivitas",
+    "startingPrice": 55000,
+    "bookingUrl": "https://medaniceskating.easyticket.id/",
+    "image": "/media/easyticket-tour-activity.webp"
+  },
+  {
+    "slug": "batam-ice-skating-arena",
+    "name": "Batam Ice Skating Arena",
+    "city": "Batam, Kepulauan Riau",
+    "category": "Olahraga & aktivitas",
+    "startingPrice": 110000,
+    "bookingUrl": "https://batamiceskating.easyticket.id/",
+    "image": "/media/easyticket-tour-activity.webp"
+  },
+  {
+    "slug": "sch-ice-skating-arena-sleman",
+    "name": "SCH Ice Skating Arena Sleman",
+    "city": "Sleman, DI Yogyakarta",
+    "category": "Olahraga & aktivitas",
+    "startingPrice": 110000,
+    "bookingUrl": "https://schiceskating.easyticket.id/",
+    "image": "/media/easyticket-tour-activity.webp"
+  },
+  {
+    "slug": "tentrem-on-ice-semarang",
+    "name": "Tentrem on Ice Semarang",
+    "city": "Semarang, Jawa Tengah",
+    "category": "Olahraga & aktivitas",
+    "startingPrice": 137500,
+    "bookingUrl": "https://tentremonice.easyticket.id/",
+    "image": "/media/easyticket-tour-activity.webp"
+  },
+  {
+    "slug": "opi-ice-skating-arena-palembang",
+    "name": "OPI Ice Skating Arena Palembang",
+    "city": "Palembang, Sumatera Selatan",
+    "category": "Olahraga & aktivitas",
+    "startingPrice": 110000,
+    "bookingUrl": "https://opiiceskating.easyticket.id/",
+    "image": "/media/easyticket-tour-activity.webp"
+  },
+  {
+    "slug": "ska-ice-skating-rink-pekanbaru",
+    "name": "SKA Ice Skating Rink Pekanbaru",
+    "city": "Pekanbaru, Riau",
+    "category": "Olahraga & aktivitas",
+    "startingPrice": 100000,
+    "bookingUrl": "https://skaiceskating.easyticket.id/",
+    "image": "/media/easyticket-tour-activity.webp"
+  },
+  {
+    "slug": "bali-ice-skating-arena",
+    "name": "Bali Ice Skating Arena",
+    "city": "Bali",
+    "category": "Olahraga & aktivitas",
+    "startingPrice": 110000,
+    "bookingUrl": "https://baliiceskating.easyticket.id/",
+    "image": "/media/easyticket-tour-activity.webp"
+  },
+  {
+    "slug": "gardenice-rink-bandung",
+    "name": "Gardenice Rink Bandung",
+    "city": "Bandung, Jawa Barat",
+    "category": "Olahraga & aktivitas",
+    "startingPrice": 134000,
+    "bookingUrl": "https://gardenicerink.easyticket.id/",
+    "image": "/media/easyticket-tour-activity.webp"
+  },
+  {
+    "slug": "oasis-centre-arena-jakarta",
+    "name": "Oasis Centre Arena Jakarta",
+    "city": "Jakarta",
+    "category": "Olahraga & aktivitas",
+    "startingPrice": 123000,
+    "bookingUrl": "https://oasiscentre.easyticket.id/",
+    "image": "/media/easyticket-tour-activity.webp"
+  },
+  {
+    "slug": "wisata-agro-wonosari",
+    "name": "Wisata Agro Wonosari",
+    "city": "Jawa Timur",
+    "category": "Agrowisata",
+    "startingPrice": 20000,
+    "bookingUrl": "https://agrowonosari.easyticket.id/",
+    "image": "/media/easyticket-museum-explore.webp"
+  },
+  {
+    "slug": "hasna-tirta-waterpark",
+    "matchSlug": "hasna-tirta-waterpark",
+    "name": "Hasna Tirta Waterpark",
+    "startingPrice": 30000,
+    "bookingUrl": "https://hasnatirta.easyticket.id/"
+  },
+  {
+    "slug": "g-swing-driving-range",
+    "matchSlug": "gswing-driving-range",
+    "name": "G Swing Driving Range",
+    "startingPrice": 133200,
+    "bookingUrl": "https://gswing.easyticket.id/"
+  },
+  {
+    "slug": "taman-rekreasi-selecta",
+    "matchSlug": "taman-rekreasi-selecta",
+    "name": "Taman Rekreasi Selecta",
+    "startingPrice": 50000,
+    "bookingUrl": "https://selecta.easyticket.id/"
+  },
+  {
+    "slug": "desa-coklat-bali",
+    "matchSlug": "desa-coklat-bali",
+    "name": "Desa Coklat Bali",
+    "startingPrice": 350000,
+    "bookingUrl": "https://desacoklat.easyticket.id/"
+  },
+  {
+    "slug": "bogor-aquagame",
+    "matchSlug": "bogor-aquagame",
+    "name": "Bogor Aquagame",
+    "startingPrice": 90000,
+    "bookingUrl": "https://aquagame.easyticket.id/"
+  },
+  {
+    "slug": "ebikes-bali",
+    "matchSlug": "ebikes-bali",
+    "name": "Ubud Electric Bicycle Tour by eBikes Bali",
+    "startingPrice": 690000,
+    "bookingUrl": "https://ebikesbali.easyticket.id/",
+    "city": "Ubud, Bali",
+    "category": "Tur sepeda & aktivitas",
+    "image": "https://media.tacdn.com/media/attractions-splice-spp-674x446/14/cb/7a/7e.jpg",
+    "description": "Jelajahi sawah Tegallalang, desa, dan pura di sekitar Ubud dengan sepeda listrik dan pemandu lokal.",
+    "internalPage": true
+  },
+  {
+    "slug": "hikaria",
+    "matchSlug": "hikaria",
+    "name": "Hikaria: Bali First Immersive Night Walk",
+    "startingPrice": 50000,
+    "bookingUrl": "https://hikaria.easyticket.id/"
+  },
+  {
+    "slug": "asia-heritage",
+    "matchSlug": "asia-heritage",
+    "name": "ASIA HERITAGE",
+    "startingPrice": 30000,
+    "bookingUrl": "https://asiaheritage.easyticket.id/"
+  },
+  {
+    "slug": "asia-farm-pekanbaru",
+    "matchSlug": "asia-farm-pekanbaru",
+    "name": "ASIA FARM",
+    "startingPrice": 25000,
+    "bookingUrl": "https://asiafarm.easyticket.id/"
+  },
+  {
+    "slug": "m7-tactical-pluit-village",
+    "matchSlug": "m7-tactical-pluit-village",
+    "name": "M7 Tactical - Pluit Village",
+    "startingPrice": 75000,
+    "bookingUrl": "https://m7tactical.easyticket.id/"
+  },
+  {
+    "slug": "wild-experiences-bali",
+    "matchSlug": "wild-experiences-bali",
+    "name": "Wild Art Bali",
+    "startingPrice": 175000,
+    "bookingUrl": "https://wildexpbali.easyticket.id/",
+    "city": "Pererenan, Bali",
+    "category": "Seni, sains & aktivitas keluarga",
+    "image": "https://easyticket-backend-easyticket-jrsq5n-cf68de-43-173-36-144.sslip.io/storage/destination/385bc842-12cc-42c4-b584-24bdd25f26f9.jpg",
+    "description": "Berkreasi dan bereksperimen bersama keluarga melalui aktivitas seni dan sains yang seru di Bali.",
+    "internalPage": true
+  },
+  {
+    "slug": "the-wheel-bali",
+    "matchSlug": "the-wheel-bali",
+    "name": "The Wheel Bali",
+    "startingPrice": 55000,
+    "bookingUrl": "https://thewheel.easyticket.id/"
+  },
+  {
+    "slug": "bali-taman-sari-water-sport",
+    "matchSlug": "bali-taman-sari-water-sport",
+    "name": "Bali Taman Sari Watersport",
+    "startingPrice": 55000,
+    "bookingUrl": "https://btsw.easyticket.id/",
+    "city": "Tanjung Benoa, Bali",
+    "category": "Watersport & aktivitas laut",
+    "image": "/media/bali-taman-sari-watersport.webp",
+    "description": "Pilih parasailing, banana boat, snorkeling, hingga diving untuk menikmati serunya laut Bali.",
+    "internalPage": true
+  },
+  {
+    "slug": "keramas-park",
+    "matchSlug": "keramas-park",
+    "name": "Keramas Park Bali",
+    "startingPrice": 15000,
+    "bookingUrl": "https://keramas.easyticket.id/",
+    "city": "Gianyar, Bali",
+    "category": "Waterpark & aktivitas",
+    "image": "https://cdn-imgix.headout.com/media/images/0090494e50d6610029631085c483b237-30511-bali-admission-ticket-for-keramas-park-02.png?auto=format&crop=faces&fit=crop&h=760.2&q=85&w=1216",
+    "description": "Nikmati kolam renang, seluncuran, ATV, flying fox, dan aktivitas keluarga di Keramas, Gianyar.",
+    "internalPage": true
+  },
+  {
+    "slug": "museum-pasifika",
+    "matchSlug": "museum-pasifika",
+    "name": "Museum Pasifika Bali",
+    "startingPrice": 30000,
+    "bookingUrl": "https://pasifika.easyticket.id/"
+  },
+  {
+    "slug": "kampuang-sarosah",
+    "matchSlug": "kampuang-sarosah",
+    "name": "Kampuang Sarosah",
+    "startingPrice": 15000,
+    "bookingUrl": "https://sarosah.easyticket.id/",
+    "city": "Harau, Lima Puluh Kota, Sumatera Barat",
+    "category": "Wisata budaya & keluarga",
+    "image": "/media/kampuang-sarosah.webp",
+    "description": "Jelajahi Kampung Korea, Jepang, dan Eropa, berinteraksi di Rumah Kelinci, lalu abadikan momen di spot foto tematik.",
+    "internalPage": true
+  },
+  {
+    "slug": "bsoel-mini-soccer",
+    "matchSlug": "bsoel-mini-soccer",
+    "name": "Bsoel Mini Soccer",
+    "startingPrice": 450000,
+    "bookingUrl": "https://bsoel.easyticket.id/"
+  },
+  {
+    "slug": "agrowisata-waterpark-palopo",
+    "matchSlug": "agrowisata-waterpark-palopo",
+    "name": "Agrowisata Waterpark Palopo",
+    "startingPrice": 45000,
+    "bookingUrl": "https://agrowisata.easyticket.id/"
+  },
+  {
+    "slug": "motion-studio-asia-pik",
+    "matchSlug": "motion-studio-asia-pik",
+    "name": "Motion Studio Asia PIK",
+    "startingPrice": 149000,
+    "bookingUrl": "https://msapik.easyticket.id/",
+    "city": "Pantai Indah Kapuk, Jakarta Utara",
+    "category": "Seni & aktivitas kreatif",
+    "image": "/media/motion-studio-asia-pik.webp",
+    "description": "Ciptakan karya penuh warna lewat bearbrick painting, motion art, splat art, dan slime craft.",
+    "internalPage": true
+  },
+  {
+    "slug": "columbus-waterpark",
+    "matchSlug": "columbus-waterpark",
+    "name": "Columbus Waterpark",
+    "startingPrice": 25000,
+    "bookingUrl": "https://columbus.easyticket.id/"
+  },
+  {
+    "slug": "parimas-waterpark",
+    "matchSlug": "parimas-waterpark",
+    "name": "Parimas Waterpark",
+    "startingPrice": 25000,
+    "bookingUrl": "https://parimas.easyticket.id/",
+    "city": "Pacet, Mojokerto, Jawa Timur",
+    "category": "Waterpark & keluarga",
+    "image": "/media/easyticket-tour-activity.webp",
+    "description": "Bermain air sepuasnya di kolam keluarga, seluncuran, sungai santai, dan area outbound dengan latar pegunungan.",
+    "internalPage": true
+  },
+  {
+    "slug": "motion-studio-asia",
+    "matchSlug": "motion-studio-asia",
+    "name": "Motion Studio Asia",
+    "startingPrice": 149000,
+    "bookingUrl": "https://msa.easyticket.id/"
+  },
+  {
+    "name": "Dieng Jeep Explorer",
+    "city": "Dieng, Wonosobo, Jawa Tengah",
+    "category": "Tur jeep & alam",
+    "startingPrice": 650000,
+    "image": "/media/dieng-jeep-explorer.webp",
+    "description": "Nikmati sunrise dan jelajahi panorama pegunungan Dieng dalam perjalanan jeep seharian.",
+    "slug": "dieng-jeep-explorer",
+    "internalPage": true
+  },
+  {
+    "matchSlug": "gswing-driving-range",
+    "name": "G Swing Driving Range",
+    "city": "Makassar, Sulawesi Selatan",
+    "category": "Golf & aktivitas",
+    "startingPrice": 133200,
+    "image": "/media/gswing-driving-range.webp",
+    "description": "Latihan golf lebih seru dengan pelacak bola real-time, analisis pukulan, dan mode bermain bersama.",
+    "slug": "g-swing-driving-range",
+    "internalPage": true
+  },
+  {
+    "name": "Rafting Pangalengan by Nohan Adventure",
+    "city": "Pangalengan, Kabupaten Bandung, Jawa Barat",
+    "category": "Rafting & petualangan",
+    "startingPrice": 135000,
+    "image": "https://pamoradventure.co.id/wp-content/uploads/2024/11/Snapinsta.app_355256355_957452205496515_5897178954794003487_n_1080.jpg",
+    "description": "Arungi Sungai Palayangan sejauh 4,5 km dengan pemandangan hutan Singkur dan jeram yang menantang.",
+    "slug": "rafting-pangalengan-nohan-adventure",
+    "internalPage": true
+  },
+  {
+    "name": "Sejuta Wisata Pangalengan",
+    "city": "Pangalengan, Kabupaten Bandung, Jawa Barat",
+    "category": "Paket wisata petualangan",
+    "startingPrice": 140000,
+    "image": "https://pamoradventure.co.id/wp-content/uploads/2024/11/Snapinsta.app_355256355_957452205496515_5897178954794003487_n_1080.jpg",
+    "description": "Pilih paket petualangan Pangalengan dengan rafting, flying fox, paintball, atau offroad.",
+    "slug": "sejuta-wisata-pangalengan",
+    "internalPage": true
+  }
+]

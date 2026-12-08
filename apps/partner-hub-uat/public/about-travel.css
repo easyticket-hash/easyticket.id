@@ -1,0 +1,133 @@
+.about-travel .about-hero {
+  min-height: 0;
+  align-items: center;
+  isolation: isolate;
+  background:
+    radial-gradient(ellipse at 75% 38%, #8d66cd85, transparent 54%),
+    radial-gradient(ellipse at 100% 110%, #9c65bb7a, transparent 55%),
+    linear-gradient(130deg, #211331 16%, #382258 68%, #4a2b6d);
+}
+.about-travel .about-hero-content {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 5fr);
+  align-items: center;
+  gap: clamp(24px, 4vw, 58px);
+  padding-block: clamp(28px, 4vw, 54px);
+}
+.about-travel .about-hero-image {
+  position: static;
+  display: block;
+  width: 100%;
+  max-width: 620px;
+  height: auto;
+  justify-self: center;
+  border-radius: clamp(14px, 2vw, 26px);
+  box-shadow: 0 16px 50px #160c2a5c;
+  filter: none;
+}
+.about-travel .about-hero-copy h1 {
+  max-width: 530px;
+  margin: 12px 0 18px;
+  font-size: clamp(27px, 3.4vw, 45px);
+  letter-spacing: -.045em;
+}
+.about-travel .launch-section,
+.about-travel .about-pillars {
+  padding: clamp(28px, 4vw, 54px) 0;
+}
+.about-travel .launch-section {
+  background: #f4effb;
+}
+.about-launch-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 5fr);
+  align-items: center;
+  gap: clamp(24px, 4vw, 56px);
+}
+.about-travel .launch-intro {
+  display: block;
+  margin: 0;
+}
+.about-travel .launch-carousel {
+  width: 100%;
+}
+.about-travel .launch-stage {
+  min-height: 0;
+  aspect-ratio: 1.55;
+}
+.about-travel .launch-slide {
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+}
+.about-travel .launch-slide img {
+  display: block;
+  padding: 0;
+}
+.about-travel .about-sub {
+  max-width: none;
+  color: #574c64;
+  font-size: 14px;
+  line-height: 1.65;
+}
+.about-travel .about-section-head h2,
+.about-travel .about-feature p {
+  max-width: none;
+}
+.about-travel .about-feature {
+  min-height: 0;
+}
+.about-travel .about-feature p {
+  color: #5e526a;
+  font-size: 13px;
+}
+.about-travel .about-cta-section {
+  padding-bottom: clamp(30px, 4vw, 56px);
+}
+.about-travel .cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.about-travel .about-cta-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #fff9;
+  border-radius: 12px;
+  padding: 13px 17px;
+  font-size: 12px;
+}
+.about-travel .about-cta-link:hover {
+  background: #ffffff20;
+  text-decoration: none;
+}
+@media (max-width: 1050px) {
+  .about-travel .cta-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+@media (max-width: 760px) {
+  .about-launch-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 700px) {
+  .about-travel .about-hero-content {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
+  }
+  .about-travel .about-hero-image {
+    grid-row: 1;
+  }
+  .about-travel .launch-stage {
+    aspect-ratio: 1.18;
+  }
+  .about-travel .launch-slide {
+    grid-template-rows: minmax(0, 1fr) auto;
+  }
+  .about-travel .launch-slide figcaption {
+    position: static;
+    justify-self: stretch;
+    margin: 0 8px 8px;
+  }
+}

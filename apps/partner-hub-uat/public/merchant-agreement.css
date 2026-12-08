@@ -1,0 +1,84 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f5f0fc; color: #251c36; font: 10.5pt/1.42 Arial, sans-serif; }
+nav { display: flex; justify-content: space-between; align-items: center; max-width: 210mm; margin: auto; padding: 12px; gap: 12px; }
+nav a { color: #6231bd; }
+button { border: 0; border-radius: 8px; background: #ffda2c; color: #251c36; padding: 10px 15px; font: 700 14px Arial, sans-serif; cursor: pointer; }
+.sheet { position: relative; width: 210mm; min-height: 297mm; margin: 0 auto 16px; padding: 14mm 17mm 21mm; border-top: 2mm solid #6231bd; background: white; }
+header, footer { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 8pt; color: #655b76; }
+header { padding-bottom: 4mm; border-bottom: 1px solid #ddcfee; }
+header img { width: 48mm; height: auto; }
+footer { position: absolute; bottom: 11mm; inset-inline: 17mm; padding-top: 3mm; border-top: 1px solid #ddcfee; }
+footer b, h2 { color: #6231bd; }
+h1 { font-size: 19pt; margin: 6mm 0 4mm; }
+h2 { font-size: 11.5pt; margin: 5mm 0 1mm; }
+h3 { font-size: 10.5pt; margin: 0 0 2mm; }
+p { margin: 2mm 0 3mm; }
+.fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3mm 5mm; margin-bottom: 4mm; }
+.wide { grid-column: 1 / -1; }
+label { display: block; margin-bottom: 1mm; font-size: 8.5pt; font-weight: 700; color: #655b76; }
+input, textarea, .printed-value { display: block; width: 100%; margin-top: 1mm; padding: 1.5mm 2mm; border: 1px solid #ddcfee; border-radius: 4px; background: #f5f0fc; font: 10pt/1.3 Arial, sans-serif; color: #251c36; }
+textarea { resize: vertical; min-height: 14mm; }
+.printed-value { display: none; }
+.signature { height: 29mm; border: 1px solid #ddcfee; border-radius: 6px; margin-bottom: 2mm; }
+@media screen and (max-width: 800px) {
+  .sheet { width: calc(100% - 16px); min-height: 0; padding: 16px; }
+  footer { position: static; margin-top: 20px; }
+  input, textarea { font-size: 16px; }
+}
+@page { size: A4; margin: 0; }
+@media print {
+  body { background: white; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  nav, input, textarea { display: none; }
+  .sheet { margin: 0; height: 297mm; min-height: 0; break-inside: avoid; }
+  .sheet + .sheet { break-before: page; }
+  .printed-value { display: block; min-height: 6.5mm; overflow-wrap: anywhere; white-space: pre-wrap; }
+  textarea + .printed-value { min-height: 14mm; }
+}
+.letter-meta { display: grid; gap: 1.5mm; margin: 5mm 0; }
+.letter-meta > div, .letter-meta > label { display: grid; grid-template-columns: 23mm minmax(0, 1fr); align-items: center; gap: 2mm; font-size: inherit; color: inherit; margin: 0; }
+.letter-meta input, .letter-meta .printed-value { margin: 0; }
+input[type="date"] { max-width: 62mm; }
+.sheet ul, .sheet ol { margin-block: 1.5mm 2.5mm; padding-inline-start: 7mm; }
+.sheet:first-child { font-size: 10pt; line-height: 1.32; }
+.sheet:nth-child(2) h2 { margin-top: 3mm; }
+.sheet:nth-child(2) .fields { gap: 2mm 5mm; margin-bottom: 2mm; }
+.sheet:nth-child(2) .signature { height: 24mm; }
+@media print {
+  .sheet { height: 296.5mm; }
+  .letter-meta .printed-value { border: 0; background: transparent; min-height: 0; padding: 0; }
+}
+.bd-contact-editor {
+  max-width: 210mm; margin: 0 auto 12px; padding: 0 12px;
+  display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px;
+}
+.bd-contact-editor input { background: white; }
+@media print {
+  .bd-contact-editor { display: none; }
+  .sheet .printed-value {
+    min-height: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    color: inherit;
+  }
+  .sheet .signature { border: 0; }
+  .sheet .printed-value:empty { min-height: 3mm; }
+}
+
+@media print {
+  .merchant-confirmation label > .printed-value {
+    min-height: 7mm;
+    border: 1px solid #b7a9ca;
+    border-radius: 3px;
+    padding: 1mm 2mm;
+  }
+  .merchant-confirmation label > textarea + .printed-value { min-height: 12mm; }
+  .merchant-confirmation .confirmation-signatures .printed-value {
+    border: 0;
+    border-bottom: 1px solid #b7a9ca;
+    border-radius: 0;
+    min-height: 5mm;
+    padding: 0;
+  }
+}

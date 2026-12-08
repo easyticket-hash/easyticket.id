@@ -1,0 +1,901 @@
+{
+  "checkedAt": "2026-11-27T08:01:14.428Z",
+  "destinations": [
+    {
+      "id": 1,
+      "name": "Asia Heritage",
+      "slug": "asia-heritage",
+      "status": "published",
+      "city": "Pekanbaru",
+      "merchant_id": 1
+    },
+    {
+      "id": 2,
+      "name": "CitraHarmony Waterpark",
+      "slug": "citraharmony-waterpark",
+      "status": "published",
+      "city": "Sidoarjo",
+      "merchant_id": 3
+    },
+    {
+      "id": 3,
+      "name": "Joglo Waterpark",
+      "slug": "joglo-waterpark",
+      "status": "published",
+      "city": "Mojokerto",
+      "merchant_id": 4
+    },
+    {
+      "id": 4,
+      "name": "Bali Swing",
+      "slug": "bali-swing",
+      "status": "draft",
+      "city": "Gianyar, Bali",
+      "merchant_id": 5
+    },
+    {
+      "id": 5,
+      "name": "Hamaka Bali Adventure",
+      "slug": "hamaka-bali-adventure",
+      "status": "published",
+      "city": "Sukawati, Gianyar",
+      "merchant_id": 6
+    },
+    {
+      "id": 6,
+      "name": "Kiddoland Pallangga",
+      "slug": "kiddoland-pallangga",
+      "status": "published",
+      "city": "Gowa, Sulawesi Selatan",
+      "merchant_id": 7
+    },
+    {
+      "id": 7,
+      "name": "Kiddoland Perintis",
+      "slug": "kiddoland-perintis",
+      "status": "published",
+      "city": "Makassar, Sulawesi Selatan",
+      "merchant_id": 8
+    },
+    {
+      "id": 8,
+      "name": "Kampoeng Eropa",
+      "slug": "kampoeng-eropa",
+      "status": "published",
+      "city": "Malino, Gowa",
+      "merchant_id": 9
+    },
+    {
+      "id": 9,
+      "name": "Nohan Adventure",
+      "slug": "nohan-adventure",
+      "status": "published",
+      "city": "Lokasi menyusul",
+      "merchant_id": 10
+    },
+    {
+      "id": 10,
+      "name": "Sejuta Wisata Pangalengan",
+      "slug": "sejuta-wisata-pangalengan",
+      "status": "published",
+      "city": "Pangalengan, Kabupaten Bandung, Jawa Barat",
+      "merchant_id": 11
+    },
+    {
+      "id": 11,
+      "name": "Dieng Jeep Explorer",
+      "slug": "dieng-jeep-explorer",
+      "status": "published",
+      "city": "Dieng, Wonosobo, Jawa Tengah",
+      "merchant_id": 12
+    },
+    {
+      "id": 12,
+      "name": "Motion Studio Asia",
+      "slug": "motion-studio-asia",
+      "status": "published",
+      "city": "Pondok Indah, Jakarta Selatan",
+      "merchant_id": 13
+    },
+    {
+      "id": 13,
+      "name": "Motion Studio Asia PIK",
+      "slug": "motion-studio-asia-pik",
+      "status": "published",
+      "city": "Pantai Indah Kapuk, Jakarta Utara",
+      "merchant_id": 14
+    },
+    {
+      "id": 14,
+      "name": "Parimas Waterpark",
+      "slug": "parimas-waterpark",
+      "status": "published",
+      "city": "Pacet, Mojokerto, Jawa Timur",
+      "merchant_id": 15
+    },
+    {
+      "id": 15,
+      "name": "Columbus Waterpark",
+      "slug": "columbus-waterpark",
+      "status": "published",
+      "city": "Bekasi",
+      "merchant_id": 16
+    },
+    {
+      "id": 16,
+      "name": "Agrowisata Waterpark Palopo",
+      "slug": "agrowisata-waterpark-palopo",
+      "status": "published",
+      "city": "Palopo, Sulawesi Selatan",
+      "merchant_id": 17
+    },
+    {
+      "id": 17,
+      "name": "Bsoel Mini Soccer",
+      "slug": "bsoel-mini-soccer",
+      "status": "published",
+      "city": "Makassar, Sulawesi Selatan",
+      "merchant_id": 18
+    },
+    {
+      "id": 18,
+      "name": "Kampuang Sarosah",
+      "slug": "kampuang-sarosah",
+      "status": "published",
+      "city": "Harau, Lima Puluh Kota, Sumatera Barat",
+      "merchant_id": 19
+    },
+    {
+      "id": 19,
+      "name": "Museum Pasifika",
+      "slug": "museum-pasifika",
+      "status": "published",
+      "city": "Nusa Dua, Bali",
+      "merchant_id": 20
+    },
+    {
+      "id": 20,
+      "name": "Pamor Adventure",
+      "slug": "pamor-adventure",
+      "status": "published",
+      "city": "Pangalengan, Kabupaten Bandung",
+      "merchant_id": 21
+    },
+    {
+      "id": 21,
+      "name": "Keramas Park Bali",
+      "slug": "keramas-park",
+      "status": "published",
+      "city": "Gianyar, Bali",
+      "merchant_id": 22
+    },
+    {
+      "id": 22,
+      "name": "The Wheel Bali",
+      "slug": "the-wheel-bali",
+      "status": "published",
+      "city": "Canggu, Bali",
+      "merchant_id": 23
+    },
+    {
+      "id": 23,
+      "name": "M7 Tactical Pluit Village",
+      "slug": "m7-tactical-pluit-village",
+      "status": "published",
+      "city": "Jakarta Utara",
+      "merchant_id": 24
+    },
+    {
+      "id": 24,
+      "name": "Asia Farm Pekanbaru",
+      "slug": "asia-farm-pekanbaru",
+      "status": "published",
+      "city": "Pekanbaru, Riau",
+      "merchant_id": 25
+    },
+    {
+      "id": 25,
+      "name": "Bali Taman Sari Watersport",
+      "slug": "bali-taman-sari-water-sport",
+      "status": "published",
+      "city": "Tanjung Benoa, Bali",
+      "merchant_id": 26
+    },
+    {
+      "id": 26,
+      "name": "Wild Art Bali",
+      "slug": "wild-experiences-bali",
+      "status": "published",
+      "city": "Pererenan, Bali",
+      "merchant_id": 27
+    },
+    {
+      "id": 27,
+      "name": "Ubud Electric Bicycle Tour by eBikes Bali",
+      "slug": "ebikes-bali",
+      "status": "published",
+      "city": "Ubud, Bali",
+      "merchant_id": 28
+    },
+    {
+      "id": 28,
+      "name": "Hikaria",
+      "slug": "hikaria",
+      "status": "published",
+      "city": "Tegallalang, Gianyar",
+      "merchant_id": 29
+    },
+    {
+      "id": 29,
+      "name": "Taman Rekreasi Selecta",
+      "slug": "taman-rekreasi-selecta",
+      "status": "published",
+      "city": "Batu, Jawa Timur",
+      "merchant_id": 30
+    },
+    {
+      "id": 30,
+      "name": "Desa Coklat Bali",
+      "slug": "desa-coklat-bali",
+      "status": "published",
+      "city": "Tabanan, Bali",
+      "merchant_id": 31
+    },
+    {
+      "id": 31,
+      "name": "Bogor Aquagame",
+      "slug": "bogor-aquagame",
+      "status": "published",
+      "city": "Bogor, Jawa Barat",
+      "merchant_id": 32
+    },
+    {
+      "id": 32,
+      "name": "Hasna Tirta Waterpark",
+      "slug": "hasna-tirta-waterpark",
+      "status": "published",
+      "city": "Bekasi, Jawa Barat",
+      "merchant_id": 33
+    },
+    {
+      "id": 33,
+      "name": "ASANA Artseum GWK Bali",
+      "slug": "asana-artseum-gwk-bali",
+      "status": "draft",
+      "city": "Ungasan, Bali",
+      "merchant_id": 34
+    },
+    {
+      "id": 34,
+      "name": "G Swing Driving Range",
+      "slug": "gswing-driving-range",
+      "status": "published",
+      "city": "Makassar, Sulawesi Selatan",
+      "merchant_id": 35
+    },
+    {
+      "id": 35,
+      "name": "Rafting Pangalengan by Nohan Adventure",
+      "slug": "rafting-pangalengan-nohan-adventure",
+      "status": "published",
+      "city": "Pangalengan, Kabupaten Bandung, Jawa Barat",
+      "merchant_id": 36
+    },
+    {
+      "id": 36,
+      "name": "Kolam Renang Summarecon",
+      "slug": "kolam-renang-summarecon-test",
+      "status": "published",
+      "city": "Makassar, Sulawesi Selatan",
+      "merchant_id": 37
+    },
+    {
+      "id": 38,
+      "name": "Edupark By Safari Lagoi Bintan",
+      "slug": "edupark-by-safari-lagoi-bintan",
+      "status": "published",
+      "city": "Lagoi, Bintan",
+      "merchant_id": 38
+    },
+    {
+      "id": 40,
+      "name": "Safari Lagoi Bintan",
+      "slug": "safari-lagoi-bintan",
+      "status": "published",
+      "city": "Lagoi, Bintan",
+      "merchant_id": 39
+    },
+    {
+      "id": 42,
+      "name": "Mason Elephant Park",
+      "slug": "mason-elephant-park",
+      "status": "published",
+      "city": "Bali",
+      "merchant_id": 40
+    },
+    {
+      "id": 44,
+      "name": "Mason Adventures",
+      "slug": "mason-adventures",
+      "status": "published",
+      "city": "Bali",
+      "merchant_id": 41
+    },
+    {
+      "id": 46,
+      "name": "Sari Timbul By Kubu Bali",
+      "slug": "sari-timbul-by-kubu-bali",
+      "status": "published",
+      "city": "Bali",
+      "merchant_id": 42
+    },
+    {
+      "id": 48,
+      "name": "Legian Bali Tiosurf",
+      "slug": "legian-bali-tiosurf",
+      "status": "published",
+      "city": "Legian, Bali",
+      "merchant_id": 43
+    },
+    {
+      "id": 50,
+      "name": "Jeep Wisata Merapi Adventure",
+      "slug": "jeep-wisata-merapi-adventure",
+      "status": "published",
+      "city": "Yogyakarta",
+      "merchant_id": 44
+    },
+    {
+      "id": 52,
+      "name": "Liburan Malang",
+      "slug": "liburan-malang",
+      "status": "published",
+      "city": "Malang, Jawa Timur",
+      "merchant_id": 45
+    },
+    {
+      "id": 54,
+      "name": "Devdan Show",
+      "slug": "devdan-show",
+      "status": "published",
+      "city": "Bali",
+      "merchant_id": 46
+    },
+    {
+      "id": 56,
+      "name": "Pasirpadi Bay Waterpark",
+      "slug": "pasirpadi-bay-waterpark",
+      "status": "published",
+      "city": "Pangkalpinang, Bangka Belitung",
+      "merchant_id": 47
+    },
+    {
+      "id": 58,
+      "name": "Ubud Kecak Dance",
+      "slug": "ubud-kecak-dance",
+      "status": "published",
+      "city": "Ubud, Bali",
+      "merchant_id": 48
+    },
+    {
+      "id": 60,
+      "name": "Myna Chocolate Bali",
+      "slug": "myna-chocolate-bali",
+      "status": "published",
+      "city": "Bali",
+      "merchant_id": 49
+    },
+    {
+      "id": 62,
+      "name": "Upside Down World Bali",
+      "slug": "upside-down-world-bali",
+      "status": "published",
+      "city": "Bali",
+      "merchant_id": 50
+    },
+    {
+      "id": 64,
+      "name": "Gajah Putih Bali Restaurant",
+      "slug": "gajah-putih-bali-restaurant",
+      "status": "published",
+      "city": "Bali",
+      "merchant_id": 51
+    },
+    {
+      "id": 66,
+      "name": "OCA Ice Skating Arena Surabaya",
+      "slug": "oca-ice-skating-arena-surabaya",
+      "status": "published",
+      "city": "Surabaya, Jawa Timur",
+      "merchant_id": 52
+    },
+    {
+      "id": 68,
+      "name": "MSquare Ice Skating Arena Surabaya",
+      "slug": "msquare-ice-skating-arena-surabaya",
+      "status": "published",
+      "city": "Surabaya, Jawa Timur",
+      "merchant_id": 53
+    },
+    {
+      "id": 70,
+      "name": "Medan Ice Skating Arena",
+      "slug": "medan-ice-skating-arena",
+      "status": "published",
+      "city": "Medan, Sumatera Utara",
+      "merchant_id": 54
+    },
+    {
+      "id": 72,
+      "name": "Batam Ice Skating Arena",
+      "slug": "batam-ice-skating-arena",
+      "status": "published",
+      "city": "Batam, Kepulauan Riau",
+      "merchant_id": 55
+    },
+    {
+      "id": 74,
+      "name": "SCH Ice Skating Arena Sleman",
+      "slug": "sch-ice-skating-arena-sleman",
+      "status": "published",
+      "city": "Sleman, DI Yogyakarta",
+      "merchant_id": 56
+    },
+    {
+      "id": 76,
+      "name": "Tentrem on Ice Semarang",
+      "slug": "tentrem-on-ice-semarang",
+      "status": "published",
+      "city": "Semarang, Jawa Tengah",
+      "merchant_id": 57
+    },
+    {
+      "id": 78,
+      "name": "OPI Ice Skating Arena Palembang",
+      "slug": "opi-ice-skating-arena-palembang",
+      "status": "published",
+      "city": "Palembang, Sumatera Selatan",
+      "merchant_id": 58
+    },
+    {
+      "id": 80,
+      "name": "SKA Ice Skating Rink Pekanbaru",
+      "slug": "ska-ice-skating-rink-pekanbaru",
+      "status": "published",
+      "city": "Pekanbaru, Riau",
+      "merchant_id": 59
+    },
+    {
+      "id": 82,
+      "name": "Bali Ice Skating Arena",
+      "slug": "bali-ice-skating-arena",
+      "status": "published",
+      "city": "Bali",
+      "merchant_id": 60
+    },
+    {
+      "id": 84,
+      "name": "Gardenice Rink Bandung",
+      "slug": "gardenice-rink-bandung",
+      "status": "published",
+      "city": "Bandung, Jawa Barat",
+      "merchant_id": 61
+    },
+    {
+      "id": 86,
+      "name": "Oasis Centre Arena Jakarta",
+      "slug": "oasis-centre-arena-jakarta",
+      "status": "published",
+      "city": "Jakarta",
+      "merchant_id": 62
+    },
+    {
+      "id": 88,
+      "name": "Wisata Agro Wonosari",
+      "slug": "wisata-agro-wonosari",
+      "status": "published",
+      "city": "Jawa Timur",
+      "merchant_id": 63
+    },
+    {
+      "id": 90,
+      "name": "The Ultimate Ride Experience",
+      "slug": "the-ultimate-ride-experience",
+      "status": "published",
+      "city": "Bali",
+      "merchant_id": 64
+    },
+    {
+      "id": 91,
+      "name": "Kolam Renang 1",
+      "slug": "kolam-renang-1",
+      "status": "draft",
+      "city": "Jawa Timur",
+      "merchant_id": 65
+    },
+    {
+      "id": 92,
+      "name": "Wisata Masa Lalu",
+      "slug": "wisata-masa-lalu",
+      "status": "draft",
+      "city": "Kota Makassar",
+      "merchant_id": 68
+    },
+    {
+      "id": 93,
+      "name": "Taman Bermain BSS",
+      "slug": "taman-bermain-bss",
+      "status": "draft",
+      "city": "Makassar",
+      "merchant_id": 67
+    },
+    {
+      "id": 94,
+      "name": "Aquapark Makassar",
+      "slug": "aquapark-makassar",
+      "status": "draft",
+      "city": "Makassar",
+      "merchant_id": 66
+    },
+    {
+      "id": 95,
+      "name": "Gowa Pantai",
+      "slug": "gowa-pantai",
+      "status": "published",
+      "city": "Gowa",
+      "merchant_id": 70
+    }
+  ],
+  "merchants": [
+    {
+      "id": 1,
+      "name": "Asia Heritage",
+      "status": "active"
+    },
+    {
+      "id": 2,
+      "name": "Taman Gowa",
+      "status": "active"
+    },
+    {
+      "id": 3,
+      "name": "CitraHarmony Waterpark",
+      "status": "active"
+    },
+    {
+      "id": 4,
+      "name": "Joglo Waterpark",
+      "status": "active"
+    },
+    {
+      "id": 5,
+      "name": "Bali Swing",
+      "status": "active"
+    },
+    {
+      "id": 6,
+      "name": "Hamaka Bali Adventure",
+      "status": "active"
+    },
+    {
+      "id": 7,
+      "name": "Kiddoland Pallangga",
+      "status": "active"
+    },
+    {
+      "id": 8,
+      "name": "Kiddoland Perintis",
+      "status": "active"
+    },
+    {
+      "id": 9,
+      "name": "Kampoeng Eropa",
+      "status": "active"
+    },
+    {
+      "id": 10,
+      "name": "Nohan Adventure",
+      "status": "active"
+    },
+    {
+      "id": 11,
+      "name": "Sejuta Wisata Pangalengan",
+      "status": "active"
+    },
+    {
+      "id": 12,
+      "name": "Dieng Jeep Explorer",
+      "status": "active"
+    },
+    {
+      "id": 13,
+      "name": "Motion Studio Asia",
+      "status": "active"
+    },
+    {
+      "id": 14,
+      "name": "Motion Studio Asia PIK",
+      "status": "active"
+    },
+    {
+      "id": 15,
+      "name": "Parimas Waterpark",
+      "status": "active"
+    },
+    {
+      "id": 16,
+      "name": "Columbus Waterpark",
+      "status": "active"
+    },
+    {
+      "id": 17,
+      "name": "Agrowisata Waterpark Palopo",
+      "status": "active"
+    },
+    {
+      "id": 18,
+      "name": "Bsoel Mini Soccer",
+      "status": "active"
+    },
+    {
+      "id": 19,
+      "name": "Kampuang Sarosah",
+      "status": "active"
+    },
+    {
+      "id": 20,
+      "name": "Museum Pasifika",
+      "status": "active"
+    },
+    {
+      "id": 21,
+      "name": "Pamor Adventure",
+      "status": "active"
+    },
+    {
+      "id": 22,
+      "name": "Keramas Park",
+      "status": "active"
+    },
+    {
+      "id": 23,
+      "name": "The Wheel Bali",
+      "status": "active"
+    },
+    {
+      "id": 24,
+      "name": "M7 Tactical Pluit Village",
+      "status": "active"
+    },
+    {
+      "id": 25,
+      "name": "Asia Farm Pekanbaru",
+      "status": "active"
+    },
+    {
+      "id": 26,
+      "name": "Bali Taman Sari Water Sport",
+      "status": "active"
+    },
+    {
+      "id": 27,
+      "name": "Wild Experiences Bali",
+      "status": "active"
+    },
+    {
+      "id": 28,
+      "name": "eBikes Bali",
+      "status": "active"
+    },
+    {
+      "id": 29,
+      "name": "Hikaria",
+      "status": "active"
+    },
+    {
+      "id": 30,
+      "name": "Taman Rekreasi Selecta",
+      "status": "active"
+    },
+    {
+      "id": 31,
+      "name": "Desa Coklat Bali",
+      "status": "active"
+    },
+    {
+      "id": 32,
+      "name": "Bogor Aquagame",
+      "status": "active"
+    },
+    {
+      "id": 33,
+      "name": "Hasna Tirta Waterpark",
+      "status": "active"
+    },
+    {
+      "id": 34,
+      "name": "ASANA Artseum GWK Bali",
+      "status": "active"
+    },
+    {
+      "id": 35,
+      "name": "GSwing Driving Range",
+      "status": "active"
+    },
+    {
+      "id": 36,
+      "name": "Rafting Pangalengan by Nohan Adventure",
+      "status": "active"
+    },
+    {
+      "id": 37,
+      "name": "Kolam Renang Summarecon",
+      "status": "active"
+    },
+    {
+      "id": 38,
+      "name": "Edupark By Safari Lagoi Bintan",
+      "status": "active"
+    },
+    {
+      "id": 39,
+      "name": "Safari Lagoi Bintan",
+      "status": "active"
+    },
+    {
+      "id": 40,
+      "name": "Mason Elephant Park",
+      "status": "active"
+    },
+    {
+      "id": 41,
+      "name": "Mason Adventures",
+      "status": "active"
+    },
+    {
+      "id": 42,
+      "name": "Sari Timbul By Kubu Bali",
+      "status": "active"
+    },
+    {
+      "id": 43,
+      "name": "Legian Bali Tiosurf",
+      "status": "active"
+    },
+    {
+      "id": 44,
+      "name": "Jeep Wisata Merapi Adventure",
+      "status": "active"
+    },
+    {
+      "id": 45,
+      "name": "Liburan Malang",
+      "status": "active"
+    },
+    {
+      "id": 46,
+      "name": "Devdan Show",
+      "status": "active"
+    },
+    {
+      "id": 47,
+      "name": "Pasirpadi Bay Waterpark",
+      "status": "active"
+    },
+    {
+      "id": 48,
+      "name": "Ubud Kecak Dance",
+      "status": "active"
+    },
+    {
+      "id": 49,
+      "name": "Myna Chocolate Bali",
+      "status": "active"
+    },
+    {
+      "id": 50,
+      "name": "Upside Down World Bali",
+      "status": "active"
+    },
+    {
+      "id": 51,
+      "name": "Gajah Putih Bali Restaurant",
+      "status": "active"
+    },
+    {
+      "id": 52,
+      "name": "OCA Ice Skating Arena Surabaya",
+      "status": "active"
+    },
+    {
+      "id": 53,
+      "name": "MSquare Ice Skating Arena Surabaya",
+      "status": "active"
+    },
+    {
+      "id": 54,
+      "name": "Medan Ice Skating Arena",
+      "status": "active"
+    },
+    {
+      "id": 55,
+      "name": "Batam Ice Skating Arena",
+      "status": "active"
+    },
+    {
+      "id": 56,
+      "name": "SCH Ice Skating Arena Sleman",
+      "status": "active"
+    },
+    {
+      "id": 57,
+      "name": "Tentrem on Ice Semarang",
+      "status": "active"
+    },
+    {
+      "id": 58,
+      "name": "OPI Ice Skating Arena Palembang",
+      "status": "active"
+    },
+    {
+      "id": 59,
+      "name": "SKA Ice Skating Rink Pekanbaru",
+      "status": "active"
+    },
+    {
+      "id": 60,
+      "name": "Bali Ice Skating Arena",
+      "status": "active"
+    },
+    {
+      "id": 61,
+      "name": "Gardenice Rink Bandung",
+      "status": "active"
+    },
+    {
+      "id": 62,
+      "name": "Oasis Centre Arena Jakarta",
+      "status": "active"
+    },
+    {
+      "id": 63,
+      "name": "Wisata Agro Wonosari",
+      "status": "active"
+    },
+    {
+      "id": 64,
+      "name": "The Ultimate Ride Experience",
+      "status": "active"
+    },
+    {
+      "id": 65,
+      "name": "Admin Easyticket",
+      "status": "active"
+    },
+    {
+      "id": 66,
+      "name": "Aquapark Makassar",
+      "status": "active"
+    },
+    {
+      "id": 67,
+      "name": "Taman Bermain Bss",
+      "status": "active"
+    },
+    {
+      "id": 68,
+      "name": "Wisata masa lalu",
+      "status": "active"
+    },
+    {
+      "id": 69,
+      "name": "BSS Parking",
+      "status": "active"
+    },
+    {
+      "id": 70,
+      "name": "Gowa Sarana Indah Pantai",
+      "status": "active"
+    }
+  ]
+}

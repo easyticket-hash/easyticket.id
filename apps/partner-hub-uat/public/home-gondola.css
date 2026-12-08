@@ -1,0 +1,391 @@
+/* The scenery moves behind a fixed cabin, with a separate narrow window for phones. */
+body:has(.gondola-frame) .nav{position:absolute;inset:0 0 auto;background:none;border:0;box-shadow:none;backdrop-filter:none}
+body:has(.gondola-frame) .nav.scrolled{position:fixed;background:#28163ff5;box-shadow:0 4px 22px #27103830}
+body:has(.gondola-frame) .nav-inner{width:min(96%,1420px);height:70px;gap:12px}
+body:has(.gondola-frame) .nav .logo-light{display:block;width:139px;max-width:none}
+body:has(.gondola-frame) .nav .logo-dark{display:none}
+body:has(.gondola-frame) .nav .links{gap:clamp(10px,1.35vw,22px);padding:10px 18px;border-radius:40px;border:1px solid #ffffff65;background:#301748ab;backdrop-filter:blur(12px)}
+body:has(.gondola-frame) .nav .links>a,body:has(.gondola-frame) .nav .dest-menu-wrap>a,body:has(.gondola-frame) .nav .icon-button,body:has(.gondola-frame) .nav .hamb{color:#fff}
+body:has(.gondola-frame) .nav-actions{display:flex;align-items:center;gap:8px}
+#heroCarousel{isolation:isolate;position:relative;display:grid;place-items:center;height:clamp(560px,47vw,730px);min-height:0;max-height:none;margin:0;overflow:hidden;background:#251439;text-align:center}
+#heroCarousel::before,#heroCarousel::after{content:none}
+.gondola-view,.gondola-panorama,.gondola-frame{position:absolute;inset:0;pointer-events:none}
+.gondola-panorama{background:url('/media/gondola-panorama.webp') center center/cover no-repeat;animation:gondola-drift 8s ease-in-out infinite alternate;transform:scale(1.12)}
+.gondola-view::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 42%,#f7faffca,transparent 64%)}
+.gondola-frame{background:url('/media/gondola-frame.webp') center/100% 100% no-repeat;z-index:1}
+@keyframes gondola-drift{from{transform:translateX(-5%) scale(1.12)}to{transform:translateX(5%) scale(1.12)}}
+.gondola-paused .gondola-panorama{animation-play-state:paused}
+#heroCarousel .hero-grid{position:relative;z-index:2;display:block;width:min(68%,850px);padding:0;margin:0;height:auto;min-height:0;text-align:center;transform:translateY(-5%)}
+#heroCarousel .hero-copy-wrap{width:100%;max-width:none;margin:0;padding:0;text-align:center}
+#heroCarousel h1{margin:0 auto;color:#251439;max-width:850px;font-size:clamp(37px,5vw,74px);line-height:1.03;letter-spacing:-.057em;text-shadow:0 2px 18px #fff9}
+#heroCarousel h1 .hero-accent{color:#642bba;background:none;-webkit-text-fill-color:currentColor}
+#heroCarousel .hero-copy{margin:13px auto 23px;color:#30243d;font-size:clamp(13px,1.2vw,16px);font-weight:500;max-width:500px;text-shadow:0 1px 8px #fff}
+#heroCarousel #searchForm{display:grid;grid-template-columns:minmax(0,1fr) 145px auto;align-items:stretch;gap:7px;width:min(100%,650px);max-width:none;margin:0 auto;padding:7px;border:1px solid #fff;background:#fffaf2f7;border-radius:20px;box-shadow:0 9px 30px #29134440;text-align:left}
+#searchForm .gondola-location,#searchForm .gondola-date{min-width:0;display:flex;align-items:center;gap:6px;margin:0;padding:0 10px;color:#3c2853}
+#searchForm .gondola-date{align-items:flex-start;justify-content:center;flex-direction:column;gap:0;border-left:1px solid #ddd2eb}
+#gondolaDateLabel{font-size:10px;font-weight:750}
+#heroCarousel #searchForm input{width:100%;min-width:0;min-height:0;margin:0;padding:4px 0;color:#291a3a;background:none;box-shadow:none;border:0;font-size:13px}
+#heroCarousel #searchForm button{width:auto;min-height:46px;padding:0 17px;border:0;border-radius:13px;background:#ffce54;color:#301c42;font-size:13px;font-weight:900;white-space:nowrap}
+#heroCarousel #searchForm button:hover{background:#ffe087}
+#heroCarousel .hero-categories{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:14px auto 0;width:100%;max-width:none}
+#heroCarousel .hero-categories a{display:inline-flex;gap:5px;align-items:center;justify-content:center;flex:none;flex-direction:row;min-height:34px;padding:5px 10px;margin:0;border-radius:99px;background:#54268c;color:#ffdf72;border:1px solid #7548aa;font-size:11px;font-weight:800;box-shadow:0 4px 12px #28183b20}
+#heroCarousel .hero-categories b{width:17px;height:17px;margin:0;padding:0;background:none!important;color:inherit;box-shadow:none;text-shadow:none}
+#heroCarousel .hero-categories svg{width:17px;height:17px}
+.gondola-controls{position:absolute;z-index:3;bottom:12px;left:0;right:0;display:flex;justify-content:center;gap:6px}
+.gondola-controls button,.intro-actions button{border:1px solid #ffffff60;border-radius:99px;padding:6px 10px;color:#fff;background:#25133cd9;font:inherit;font-size:11px;cursor:pointer}
+.gondola-controls button:hover,.intro-actions button:hover{background:#6635a2}
+#destinasi-pilihan{background:#fffaf3;padding:47px 0 32px}
+#destinasi-pilihan .section-head{justify-content:center;align-items:center;text-align:center;margin-bottom:18px}
+#destinasi-pilihan .section-head .section-sub{margin-inline:auto}
+#destinasi-pilihan .section-head{position:relative}
+#destinasi-pilihan h2{font-size:clamp(29px,3.5vw,45px);letter-spacing:-.05em}
+.gondola-filters,.gondola-dots{display:flex;flex-wrap:wrap;justify-content:center;gap:7px}
+.gondola-filters button{border:1px solid #e8dcf6;border-radius:99px;background:#fff;color:#48276d;padding:8px 13px;font:inherit;font-size:12px;font-weight:800;cursor:pointer}
+.gondola-filters [aria-pressed=true]{color:#fff;background:#6431b2;border-color:#6431b2}
+.gondola-carousel{position:relative;margin-top:9px}
+#experiences{position:relative;display:block;height:370px;min-height:0;overflow:hidden;touch-action:pan-y}
+#experiences>.loading-note{margin-top:150px;text-align:center}
+.gondola-card{position:absolute;left:50%;top:14px;width:min(330px,72%);height:326px;display:flex;flex-direction:column;overflow:hidden;color:#231b30;background:#fff;border:1px solid #ece0f4;border-radius:23px;text-decoration:none;box-shadow:0 12px 24px #42255c29;transform:translateX(calc(-50% + var(--x,0) * clamp(106px,18vw,235px))) translateY(calc(var(--depth,0) * 11px)) scale(var(--scale,1));transition:transform .38s ease,opacity .28s ease;z-index:var(--layer,5)}
+.gondola-card[aria-hidden=true]{opacity:0;visibility:hidden;pointer-events:none}
+.gondola-card-photo{position:relative;flex:none;height:184px;background:#e9ddf7;overflow:hidden}
+.gondola-card-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.gondola-card-photo span{position:absolute;top:11px;left:11px;max-width:90%;border-radius:99px;background:#fff9f0;padding:5px 9px;font-size:10px;font-weight:800}
+.gondola-card-body{display:flex;flex:1;min-height:0;flex-direction:column;gap:5px;padding:14px 15px}
+.gondola-card h3{margin:0;font-size:19px;line-height:1.14;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.gondola-address{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;color:#645372}
+.gondola-card-bottom{display:flex;justify-content:space-between;align-items:end;gap:8px;margin-top:auto;padding-top:9px;border-top:1px solid #f0e8f5}
+.gondola-card-bottom small{display:block;color:#645372;font-size:10px}
+.gondola-card-bottom strong,.gondola-card-bottom b{color:#5f2ab3}
+.gondola-card-bottom b{font-size:11px}
+.gondola-carousel>.carousel-arrow{position:absolute;z-index:10;top:43%;width:41px;height:41px;border-radius:50%;background:#fff;color:#5a2ca3;border:1px solid #dfd0f2;box-shadow:0 4px 14px #39244a23}
+#experiencePrev{left:2px}#experienceNext{right:2px}
+.gondola-dots button{width:25px;height:24px;padding:0;border:0;border-radius:99px;background:none;cursor:pointer;display:grid;place-items:center}
+.gondola-dots button::before{content:"";width:8px;height:8px;border-radius:99px;background:#ae9ac4}
+.gondola-dots button[aria-current=true]::before{width:19px;background:#6b37b5}
+.gondola-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.intro-open{overflow:hidden}
+.ticket-intro{position:fixed;z-index:99999;inset:0;display:grid;place-content:center;justify-items:center;gap:35px;background:radial-gradient(ellipse at center,#884fce,#3c1b68 68%,#25113f);transition:background .48s ease}
+.ticket-intro[hidden],.gondola-panorama[hidden],.gondola-controls button[hidden]{display:none}
+.intro-ticket{width:min(89vw,600px);display:grid;grid-template-columns:1fr 22%;color:#4b2676;filter:drop-shadow(0 19px 27px #20103180);transform:rotate(-7deg);animation:ticket-arrive .4s ease-out}
+.intro-main,.intro-stub{min-width:0;background:#fff0cc;display:flex;flex-direction:column;justify-content:center;gap:10px;padding:clamp(15px,4vw,30px);position:relative}
+.intro-main{border-radius:14px 0 0 14px;mask:radial-gradient(circle at 0 50%,transparent 12px,#000 13px)}
+.intro-stub{border-left:2px dashed #8a66a6;border-radius:0 14px 14px 0;align-items:center;text-align:center;padding:10px 5px;mask:radial-gradient(circle at 100% 50%,transparent 12px,#000 13px)}
+.intro-main img{width:min(135px,65%);height:auto}
+.intro-main strong{font-size:clamp(22px,8vw,55px);line-height:.98;letter-spacing:-.055em}
+.intro-main small,.intro-stub span,.intro-stub small{font-size:10px;font-weight:850;letter-spacing:.12em}
+.intro-main>span{font-size:12px;font-weight:750}
+.intro-stub i{width:65%;height:38px;background:repeating-linear-gradient(90deg,#4b2676 0 2px,transparent 2px 4px,#4b2676 4px 5px,transparent 5px 8px)}
+.ticket-intro.tearing{background:transparent}
+.tearing .intro-main{animation:ticket-left .75s ease-in forwards}
+.tearing .intro-stub{animation:ticket-right .75s ease-in forwards}
+.tearing .intro-actions{opacity:0}
+@keyframes ticket-arrive{from{opacity:0;transform:translateY(15px) scale(.93) rotate(-10deg)}}
+@keyframes ticket-left{65%{opacity:1}to{transform:translate(-90vw,25vh) rotate(-24deg);opacity:0}}
+@keyframes ticket-right{65%{opacity:1}to{transform:translate(65vw,-25vh) rotate(30deg);opacity:0}}
+@media(max-width:900px){
+ body:has(.gondola-frame) .nav-inner{height:59px;width:92%}
+ body:has(.gondola-frame) .nav .logo-light{width:119px}
+ body:has(.gondola-frame) .nav .hamb{display:inline-grid;place-items:center;border:1px solid #ffffff5e;background:#301748ba;border-radius:11px;min-width:40px;min-height:39px}
+ body:has(.gondola-frame) .nav .links{display:none}
+ body:has(.gondola-frame) .nav .links.open{display:flex;position:absolute;inset:59px 4% auto;flex-direction:column;align-items:stretch;background:#311c4cf5;border-radius:17px;max-height:75vh;overflow:auto;padding:12px 18px}
+ #heroCarousel .hero-grid{width:75%}
+}
+@media(max-width:600px){
+ #heroCarousel{height:clamp(560px,85svh,655px)}
+ .gondola-panorama{background-position:63% center}
+ .gondola-frame{inset:57px 9px 39px;background:none;border:8px solid #40234e;border-radius:45px;box-shadow:0 0 0 70px #291437,inset 0 0 0 2px #a17aaf,0 0 0 2px #9968a5}
+ .gondola-view::after{background:radial-gradient(ellipse at 50% 43%,#fffdf3e8,transparent 78%)}
+ #heroCarousel .hero-grid{width:calc(100% - 66px);transform:none}
+ #heroCarousel h1{font-size:clamp(31px,9vw,48px)}
+ #heroCarousel .hero-copy{margin:10px auto 16px;font-size:14px}
+ #heroCarousel #searchForm{grid-template-columns:1fr 1fr;gap:5px;padding:6px;border-radius:15px}
+ #searchForm .gondola-location{grid-column:1/-1;min-height:39px;border-bottom:1px solid #eee3f4}
+ #searchForm .gondola-date{border:0;padding:0 5px}
+ #heroCarousel #searchForm button{padding:0 7px;font-size:12px}
+ #heroCarousel .hero-categories{gap:5px;margin-top:10px}
+ #heroCarousel .hero-categories a{padding:4px 7px;font-size:10px;min-height:29px}
+ #heroCarousel .hero-categories b,#heroCarousel .hero-categories svg{width:13px;height:13px}
+ #destinasi-pilihan{padding:35px 0 25px}
+ #experiences{height:340px}
+ .gondola-card{width:min(280px,74%);height:306px}
+ .gondola-card-photo{height:163px}
+ .gondola-carousel>.carousel-arrow{width:33px;height:33px}
+ .gondola-dots{gap:0}
+}
+@media(prefers-reduced-motion:reduce){.gondola-panorama{animation:none}.gondola-card{transition:none}}
+
+body:has(.gondola-frame) .nav #mainNav > a,
+body:has(.gondola-frame) .nav #mainNav .dest-menu-wrap > a{
+  font-size:12px;font-weight:500;color:#fcf7ff;text-shadow:none
+}
+body:has(.gondola-frame) .nav #mainNav > a:hover,
+body:has(.gondola-frame) .nav #mainNav .dest-menu-wrap > a:hover{color:#ffd967}
+#heroCarousel .hero-categories a,#heroCarousel .hero-categories span{
+  font-weight:650;text-shadow:none
+}
+#heroCarousel .hero-categories a:hover{background:#6434a0}
+#heroCarousel .hero-categories a:focus-visible{outline:2px solid #ffdf72;outline-offset:2px}
+.intro-actions{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
+.intro-actions button{font-size:12px;padding:8px 13px}
+#introSound:not([hidden]){background:#fff0cc;color:#4b2676;border-color:#fff0cc}
+
+/* Offers share the perforation and rounded edges of the opening ticket. */
+#promo{background:linear-gradient(#fffaf3,#f6edff);padding:45px 0 43px}
+#promo .section-head,#technology .section-head{margin-bottom:20px}
+#promo .section-head h2,#technology .section-head h2{
+  color:#2e1945;font-size:clamp(27px,3vw,39px);letter-spacing:-.045em
+}
+#promo .section-head .text-link{
+  color:#632faf;background:#fff;padding:8px 13px;border:1px solid #e4d3f7;border-radius:99px;white-space:nowrap
+}
+#promo .home-promo-track{
+  display:grid;grid-template-columns:none;grid-auto-flow:column;
+  grid-auto-columns:calc((100% - 24px)/3);gap:12px;overflow-x:auto;
+  scroll-snap-type:x mandatory;padding:4px 0 12px;
+}
+.promo-ticket{
+  isolation:isolate;position:relative;display:grid;grid-template-columns:minmax(76px,28%) minmax(0,1fr);
+  min-height:158px;align-items:stretch;overflow:hidden;border-radius:17px;
+  background:var(--promo-color);color:#fff;scroll-snap-align:start;
+  transition:filter .2s;
+}
+.promo-ticket:hover{filter:brightness(1.1)}
+.promo-ticket:focus-visible{outline:3px solid #7138b9;outline-offset:-3px}
+.promo-ticket-photo{
+  position:absolute;z-index:-1;inset:0 0 0 51%;
+  background-size:cover;background-position:center;
+  mask-image:linear-gradient(to right,transparent,#000 70%);
+}
+.promo-ticket::after{
+  content:"";position:absolute;z-index:-1;inset:0;
+  background:linear-gradient(90deg,transparent 40%,#25103969);
+}
+.promo-ticket-value,.promo-ticket-detail{
+  display:flex;flex-direction:column;justify-content:center;min-width:0;gap:5px
+}
+.promo-ticket-value{
+  position:relative;text-align:center;padding:10px 4px;border-right:1px dashed #fff8;color:#ffdc69
+}
+.promo-ticket-value::before,.promo-ticket-value::after{
+  content:"";position:absolute;right:-7px;width:13px;height:13px;border-radius:50%;background:#f8f0fc
+}
+.promo-ticket-value::before{top:-7px}.promo-ticket-value::after{bottom:-7px}
+.promo-ticket-value small,.promo-ticket-detail small{font-size:9px;font-weight:650;letter-spacing:.05em}
+.promo-ticket-value strong{font-size:clamp(19px,2.5vw,34px);letter-spacing:-.06em;line-height:1}
+.promo-ticket-detail{align-items:flex-start;padding:14px;line-height:1.28}
+.promo-ticket-detail small{color:#fff0ff}
+.promo-ticket-detail strong{font-size:clamp(15px,1.55vw,21px);letter-spacing:-.025em}
+.promo-ticket-detail>span{font-size:10px;color:#fff}
+.promo-ticket-detail b{margin-top:4px;border-radius:99px;background:#ffda64;color:#331c4f;padding:5px 9px;font-size:10px}
+#technology{padding:43px 0 48px;background:linear-gradient(180deg,#f6edff,#fffaf3)}
+#technology .section-head{text-align:center;justify-content:center}
+#technology .steps{margin:0;gap:12px}
+#technology .step{
+  position:relative;align-items:center;gap:16px;padding:20px 16px;
+  background:#fffdf8;border:1px solid #e5d5f5;border-radius:16px;box-shadow:0 5px 16px #41276b0d
+}
+#technology .step-icon{
+  width:46px;height:46px;border-radius:12px;border:0;box-shadow:none;background:#efe3ff;font-size:21px;
+}
+#technology .step-two .step-icon{background:#ffefbd}
+#technology .step h3{color:#432266;font-size:14px;margin-bottom:5px}
+#technology .step p{font-size:12px;line-height:1.5}
+@media(max-width:900px){
+  #promo .home-promo-track{grid-auto-columns:calc((100% - 12px)/2)}
+}
+@media(max-width:700px){
+  #promo,#technology{padding:33px 0}
+  #promo .home-promo-track{grid-auto-columns:min(87%,360px)}
+  .promo-ticket{min-height:150px}
+  .promo-ticket-value strong{font-size:24px}
+  #technology .steps{grid-template-columns:1fr;gap:9px}
+  #technology .step{padding:14px 15px}
+}
+
+#heroCarousel #heroCopy{
+  max-width:100%;font-size:clamp(12px,1.15vw,16px);
+}
+.promo-ticket-merchant .promo-ticket-value small{
+  font-size:clamp(12px,1.25vw,16px);letter-spacing:0;
+}
+.promo-ticket-merchant .promo-ticket-value strong{
+  font-size:clamp(16px,1.8vw,26px);letter-spacing:0;
+}
+
+#merchant{padding:36px 0 28px;background:#fffaf3}
+#merchant .merchant{
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.83fr);gap:0;
+  padding:0;background:#402168;border:1px solid #5f3789;box-shadow:0 10px 24px #44226924;
+}
+#merchant .merchant::after{content:none}
+#merchant .merchant-copy{padding:clamp(22px,3.5vw,44px)}
+#merchant .merchant h2{margin:9px 0 12px;font-size:clamp(21px,2.6vw,34px);line-height:1.17}
+#merchant .merchant-copy p:not(.kicker){color:#f2e5ff;margin:0;font-size:clamp(12px,1.2vw,14px)}
+#merchant .merchant .join{display:inline-flex;margin-top:18px;white-space:normal}
+.merchant-view{
+  display:grid;grid-template-columns:1fr 1.35fr;gap:4px;overflow:hidden;
+  height:clamp(174px,21vw,260px);align-self:center;margin:12px 12px 12px 0;border:3px solid #b38bd1;border-radius:22px;
+  background:#29183f;
+}
+.merchant-view img{width:100%;height:100%;min-height:0;min-width:0;object-fit:cover}
+.merchant-view img:first-child{object-position:center 42%}
+.merchant-view img:last-child{object-position:58% center}
+.partner-section {
+  margin: 0;
+  padding: 20px 0 24px;
+  overflow: hidden;
+  background: linear-gradient(110deg, #f4ecff, #fff8ed, #f4ecff);
+}
+.partner-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+.partner-title {
+  margin: 0;
+  color: #63339e;
+  font-size: 21px;
+}
+.partner-motion {
+  padding: 5px 10px;
+  border: 1px solid #dfcfee;
+  border-radius: 999px;
+  background: #fff;
+  color: #542881;
+  font-size: 11px;
+}
+.partner-marquee {
+  overflow-x: auto;
+  padding: 5px 0 8px;
+}
+.partner-track {
+  display: flex;
+  width: max-content;
+}
+.partner-track.is-ready {
+  animation: partner-scroll 36s linear infinite;
+}
+.partner-marquee:focus-visible .partner-track,
+.partner-track.is-paused {
+  animation-play-state: paused;
+}
+@media (hover: hover) {
+  .partner-marquee:hover .partner-track {
+    animation-play-state: paused;
+  }
+}
+.partner-marquee:has(.is-ready) {
+  overflow: hidden;
+  mask-image: linear-gradient(90deg, transparent, #000 3% 97%, transparent);
+}
+@keyframes partner-scroll {
+  to { transform: translateX(-50%); }
+}
+.partner-group {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 12px;
+  padding: 0 6px;
+}
+.partner-card {
+  display: grid;
+  flex: none;
+  width: clamp(108px, 11vw, 152px);
+  height: clamp(76px, 7.5vw, 106px);
+  padding: 6px;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  border: 1px solid #e7dcef;
+  border-radius: 15px;
+  background: #fff;
+  box-shadow: 0 2px 5px #4022691c;
+}
+.partner-card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  object-fit: contain;
+}
+@media (prefers-reduced-motion: reduce) {
+  .partner-track.is-ready { animation: none; }
+  .partner-marquee:has(.is-ready) { overflow-x: auto; mask-image: none; }
+  .partner-group[aria-hidden="true"], .partner-motion { display: none; }
+}
+.footer .footer-col a{
+  display:flex;align-items:baseline;justify-content:flex-start;
+  margin-top:8px;padding:3px 0;color:#61596b;font-weight:450;font-size:12px;
+  text-decoration:underline;text-underline-offset:3px;
+}
+.footer .footer-col a:hover,.footer .footer-col a:focus-visible{color:#552593}
+.footer .footer-col a:focus-visible{outline:2px solid #7040ad;outline-offset:2px}
+#destinasi-pilihan .destination-all{
+  display:flex;width:max-content;max-width:100%;margin:11px auto 0;
+  justify-content:center;padding:10px 18px;border-radius:12px;
+  color:#51278a;background:#ffda65;font-size:13px;font-weight:800;
+}
+#destinasi-pilihan .destination-all:hover{background:#ffe793}
+@media(max-width:600px){
+  #merchant{padding:26px 0 19px}
+  #merchant .merchant{grid-template-columns:1fr}
+  .merchant-view{height:115px;min-height:0;margin:0 10px 10px;border-radius:15px}
+  .footer .footer-col a{font-size:11px}
+}
+
+@media(max-width:700px){
+  #promo .home-promo-track{
+    grid-auto-flow:row;grid-template-columns:1fr;grid-auto-columns:auto;
+    overflow:visible;scroll-snap-type:none;gap:8px;padding:0;
+  }
+  #promo .promo-ticket{min-height:103px;grid-template-columns:minmax(67px,25%) minmax(0,1fr);border-radius:12px}
+  #promo .promo-ticket-detail{padding:8px 11px;gap:3px}
+  #promo .promo-ticket-detail strong{font-size:14px}
+  #promo .promo-ticket-detail small,#promo .promo-ticket-value small{font-size:9px}
+  #promo .promo-ticket-merchant .promo-ticket-value small{font-size:12px}
+  #promo .promo-ticket-value strong{font-size:21px}
+  #promo .promo-ticket-detail b{margin-top:1px;padding:4px 8px}
+  #promo .home-mobile-more{min-height:36px;margin-top:12px;padding:6px 12px}
+}
+@media(max-width:600px){
+  body:has(.gondola-frame) .nav{height:50px}
+  body:has(.gondola-frame) .nav-inner{height:50px}
+  body:has(.gondola-frame) .nav .logo-light{width:105px}
+  body:has(.gondola-frame) .nav .hamb{min-width:35px;min-height:33px}
+  body:has(.gondola-frame) .nav .links.open{top:50px}
+  #heroCarousel{height:clamp(398px,64svh,465px)}
+  .gondola-view{inset:40px 0 39px;overflow:hidden}
+  .gondola-frame{
+    inset:37px 0 26px;border:0;border-radius:0;box-shadow:none;
+    background:url('/media/gondola-frame.webp') center/140% 100% no-repeat;
+  }
+  #heroCarousel .hero-grid{width:calc(100% - 62px);transform:translateY(6px)}
+  #heroCarousel h1{font-size:clamp(25px,7.3vw,35px)}
+  #heroCarousel #heroCopy{margin:7px auto 13px;font-size:11px}
+  #heroCarousel #searchForm button{min-height:36px;height:38px}
+  #searchForm .gondola-location{min-height:32px}
+  #heroCarousel .hero-categories a{min-height:24px;padding:3px 6px}
+  #heroCarousel .hero-categories span{font-size:9px}
+  .gondola-controls{bottom:0;padding:4px 0 5px;background:#251439}
+  .gondola-controls button{padding:4px 7px;font-size:10px}
+  #destinasi-pilihan{padding:22px 0 19px}
+  #destinasi-pilihan .section-head{margin-bottom:11px}
+  #destinasi-pilihan h2{font-size:clamp(21px,6vw,28px)}
+  #destinasi-pilihan .section-sub{font-size:11px}
+  .gondola-filters{gap:4px}
+  .gondola-filters button{min-height:25px;padding:4px 8px;font-size:10px}
+  #experiences{height:267px}
+  .gondola-card{width:min(235px,70%);height:233px;top:10px;border-radius:16px}
+  .gondola-card-photo{height:125px}
+  .gondola-card-body{padding:8px 10px;gap:4px}
+  .gondola-card h3{font-size:15px}
+  .gondola-address{font-size:10px}
+  .gondola-card-bottom{padding-top:5px}
+  .gondola-card-bottom strong{font-size:13px}
+  .gondola-card-bottom b{font-size:10px}
+  .gondola-dots button{width:21px;height:20px}
+  #destinasi-pilihan .destination-all{margin-top:7px;padding:8px 13px;font-size:12px}
+  .merchant-view{height:128px}
+}

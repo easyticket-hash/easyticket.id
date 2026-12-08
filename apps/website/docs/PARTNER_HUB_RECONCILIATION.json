@@ -1,0 +1,1004 @@
+{
+  "checkedAt": "2026-11-27",
+  "sourceEntries": 111,
+  "liveDestinations": 68,
+  "exactMatches": 27,
+  "ambiguous": 0,
+  "unmatched": 84,
+  "mutationsPerformed": false,
+  "rows": [
+    {
+      "legacyId": 1,
+      "name": "CitraHarmoni Waterpark",
+      "area2025": "Jawa Timur",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 2,
+      "name": "Joglo Waterpark",
+      "area2025": "Jawa Timur",
+      "exactCandidates": [
+        {
+          "destinationId": 3,
+          "merchantId": 4,
+          "name": "Joglo Waterpark",
+          "city": "Mojokerto",
+          "status": "published"
+        }
+      ],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 3,
+      "name": "Bali Swing",
+      "area2025": "Bali",
+      "exactCandidates": [
+        {
+          "destinationId": 4,
+          "merchantId": 5,
+          "name": "Bali Swing",
+          "city": "Gianyar, Bali",
+          "status": "draft"
+        }
+      ],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 4,
+      "name": "Hamaka Bali Adventure",
+      "area2025": "Bali",
+      "exactCandidates": [
+        {
+          "destinationId": 5,
+          "merchantId": 6,
+          "name": "Hamaka Bali Adventure",
+          "city": "Sukawati, Gianyar",
+          "status": "published"
+        }
+      ],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 5,
+      "name": "Kiddoland Pallangga",
+      "area2025": "Sulawesi Selatan",
+      "exactCandidates": [
+        {
+          "destinationId": 6,
+          "merchantId": 7,
+          "name": "Kiddoland Pallangga",
+          "city": "Gowa, Sulawesi Selatan",
+          "status": "published"
+        }
+      ],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 6,
+      "name": "Kiddoland Perintis",
+      "area2025": "Sulawesi Selatan",
+      "exactCandidates": [
+        {
+          "destinationId": 7,
+          "merchantId": 8,
+          "name": "Kiddoland Perintis",
+          "city": "Makassar, Sulawesi Selatan",
+          "status": "published"
+        }
+      ],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 7,
+      "name": "Kampoeng Eropa",
+      "area2025": "Sulawesi Selatan",
+      "exactCandidates": [
+        {
+          "destinationId": 8,
+          "merchantId": 9,
+          "name": "Kampoeng Eropa",
+          "city": "Malino, Gowa",
+          "status": "published"
+        }
+      ],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 8,
+      "name": "Nohan Advanture",
+      "area2025": "Jawa Barat",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 9,
+      "name": "Sejuta Wisata Pangalengan",
+      "area2025": "Jawa Barat",
+      "exactCandidates": [
+        {
+          "destinationId": 10,
+          "merchantId": 11,
+          "name": "Sejuta Wisata Pangalengan",
+          "city": "Pangalengan, Kabupaten Bandung, Jawa Barat",
+          "status": "published"
+        }
+      ],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 10,
+      "name": "Dieng Jeep Explorer",
+      "area2025": "Jawa Tengah",
+      "exactCandidates": [
+        {
+          "destinationId": 11,
+          "merchantId": 12,
+          "name": "Dieng Jeep Explorer",
+          "city": "Dieng, Wonosobo, Jawa Tengah",
+          "status": "published"
+        }
+      ],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 11,
+      "name": "Motion Studio Asia",
+      "area2025": "Jakarta",
+      "exactCandidates": [
+        {
+          "destinationId": 12,
+          "merchantId": 13,
+          "name": "Motion Studio Asia",
+          "city": "Pondok Indah, Jakarta Selatan",
+          "status": "published"
+        }
+      ],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 12,
+      "name": "Motion Studio Asia PIK",
+      "area2025": "Jakarta",
+      "exactCandidates": [
+        {
+          "destinationId": 13,
+          "merchantId": 14,
+          "name": "Motion Studio Asia PIK",
+          "city": "Pantai Indah Kapuk, Jakarta Utara",
+          "status": "published"
+        }
+      ],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 13,
+      "name": "Parimas Waterpark",
+      "area2025": "Jawa Timur",
+      "exactCandidates": [
+        {
+          "destinationId": 14,
+          "merchantId": 15,
+          "name": "Parimas Waterpark",
+          "city": "Pacet, Mojokerto, Jawa Timur",
+          "status": "published"
+        }
+      ],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 14,
+      "name": "Columbus Waterpark",
+      "area2025": "Jawa Barat",
+      "exactCandidates": [
+        {
+          "destinationId": 15,
+          "merchantId": 16,
+          "name": "Columbus Waterpark",
+          "city": "Bekasi",
+          "status": "published"
+        }
+      ],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 15,
+      "name": "Agrowisata Waterpark Palopo",
+      "area2025": "Sulawesi Selatan",
+      "exactCandidates": [
+        {
+          "destinationId": 16,
+          "merchantId": 17,
+          "name": "Agrowisata Waterpark Palopo",
+          "city": "Palopo, Sulawesi Selatan",
+          "status": "published"
+        }
+      ],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 16,
+      "name": "Bsoel Mini Soccer",
+      "area2025": "Sulawesi Selatan",
+      "exactCandidates": [
+        {
+          "destinationId": 17,
+          "merchantId": 18,
+          "name": "Bsoel Mini Soccer",
+          "city": "Makassar, Sulawesi Selatan",
+          "status": "published"
+        }
+      ],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 17,
+      "name": "Kampuang Sarosah",
+      "area2025": "Sumatera Barat",
+      "exactCandidates": [
+        {
+          "destinationId": 18,
+          "merchantId": 19,
+          "name": "Kampuang Sarosah",
+          "city": "Harau, Lima Puluh Kota, Sumatera Barat",
+          "status": "published"
+        }
+      ],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 18,
+      "name": "Museum Pasifika",
+      "area2025": "Bali",
+      "exactCandidates": [
+        {
+          "destinationId": 19,
+          "merchantId": 20,
+          "name": "Museum Pasifika",
+          "city": "Nusa Dua, Bali",
+          "status": "published"
+        }
+      ],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 19,
+      "name": "Pamor Adventure",
+      "area2025": "Jawa Barat",
+      "exactCandidates": [
+        {
+          "destinationId": 20,
+          "merchantId": 21,
+          "name": "Pamor Adventure",
+          "city": "Pangalengan, Kabupaten Bandung",
+          "status": "published"
+        }
+      ],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 20,
+      "name": "Keramas Park",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 21,
+      "name": "The Wheel",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 22,
+      "name": "M7 Tactical Pluit Village",
+      "area2025": "Jakarta",
+      "exactCandidates": [
+        {
+          "destinationId": 23,
+          "merchantId": 24,
+          "name": "M7 Tactical Pluit Village",
+          "city": "Jakarta Utara",
+          "status": "published"
+        }
+      ],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 23,
+      "name": "Asia Farm Pekanbaru",
+      "area2025": "Riau",
+      "exactCandidates": [
+        {
+          "destinationId": 24,
+          "merchantId": 25,
+          "name": "Asia Farm Pekanbaru",
+          "city": "Pekanbaru, Riau",
+          "status": "published"
+        }
+      ],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 24,
+      "name": "Asia Heritage Pekanbaru",
+      "area2025": "Riau",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 25,
+      "name": "Bali Taman Sari Water Sport",
+      "area2025": "Bali",
+      "exactCandidates": [
+        {
+          "destinationId": 25,
+          "merchantId": 26,
+          "name": "Bali Taman Sari Watersport",
+          "city": "Tanjung Benoa, Bali",
+          "status": "published"
+        }
+      ],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 26,
+      "name": "Wild Experiences",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 27,
+      "name": "eBikes Bali",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 28,
+      "name": "Hikaria",
+      "area2025": "Bali",
+      "exactCandidates": [
+        {
+          "destinationId": 28,
+          "merchantId": 29,
+          "name": "Hikaria",
+          "city": "Tegallalang, Gianyar",
+          "status": "published"
+        }
+      ],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 29,
+      "name": "Taman Rekreasi Selecta",
+      "area2025": "Jawa TImur",
+      "exactCandidates": [
+        {
+          "destinationId": 29,
+          "merchantId": 30,
+          "name": "Taman Rekreasi Selecta",
+          "city": "Batu, Jawa Timur",
+          "status": "published"
+        }
+      ],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 30,
+      "name": "Desa Coklat Bali",
+      "area2025": "Bali",
+      "exactCandidates": [
+        {
+          "destinationId": 30,
+          "merchantId": 31,
+          "name": "Desa Coklat Bali",
+          "city": "Tabanan, Bali",
+          "status": "published"
+        }
+      ],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 31,
+      "name": "Bogor Aquagame",
+      "area2025": "Jawa Barat",
+      "exactCandidates": [
+        {
+          "destinationId": 31,
+          "merchantId": 32,
+          "name": "Bogor Aquagame",
+          "city": "Bogor, Jawa Barat",
+          "status": "published"
+        }
+      ],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 32,
+      "name": "Hasna Tirta Waterpark",
+      "area2025": "Jawa Barat",
+      "exactCandidates": [
+        {
+          "destinationId": 32,
+          "merchantId": 33,
+          "name": "Hasna Tirta Waterpark",
+          "city": "Bekasi, Jawa Barat",
+          "status": "published"
+        }
+      ],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 33,
+      "name": "ASANA Artseum GWK Bali",
+      "area2025": "Bali",
+      "exactCandidates": [
+        {
+          "destinationId": 33,
+          "merchantId": 34,
+          "name": "ASANA Artseum GWK Bali",
+          "city": "Ungasan, Bali",
+          "status": "draft"
+        }
+      ],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 34,
+      "name": "GSwing",
+      "area2025": "Sulawesi Selatan",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 35,
+      "name": "Guide Fishing Pangandaran",
+      "area2025": "Jawa Barat",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 36,
+      "name": "Saiji Waterpark",
+      "area2025": "Banten",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 37,
+      "name": "Wanagiri Hidden Hill By Korina",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 38,
+      "name": "Bali Water Sport Di Tanjung Benoa By Korina",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 39,
+      "name": "Bali Ayung Rafting By Korina",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 40,
+      "name": "Bali Telagawaja Rafting By Korina",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 41,
+      "name": "Bali ATV Adventure By Korina",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 42,
+      "name": "Bali New Kuta Golf By Korina",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 43,
+      "name": "Bali Bukit Pandawa Golf By Korina",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 44,
+      "name": "Bali Handara Golf By Korina",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 45,
+      "name": "Bali Jimbaran Seafood Korina",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 46,
+      "name": "Bali Blue Lagoon Snorkeling By Korina",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 47,
+      "name": "Bali Safari Marine Park By Korina",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 48,
+      "name": "Bali Zoo By Korina",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 49,
+      "name": "Aneecha Sailing By Korina",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 50,
+      "name": "Garuda Wisnu Kencana By Korina",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 51,
+      "name": "Bale Udang Kuta Bali By Korina",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 52,
+      "name": "Day Tour Yogyakarta By Korina",
+      "area2025": "Yogyakarta",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 53,
+      "name": "Day Tour Bali By Korina",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 54,
+      "name": "Day Tour - City Tour Malang & Batu By Korina",
+      "area2025": "Jawa Timur",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 55,
+      "name": "City Tour Pantai Malang By Korina",
+      "area2025": "Jawa Timur",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 56,
+      "name": "Yogyakarta Rafting By Korina",
+      "area2025": "Yogyakarta",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 57,
+      "name": "Bali Bird Park By Korina",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 58,
+      "name": "Bali Performance Tour & Activities",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 59,
+      "name": "Nusa Penida Tour Guide",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 60,
+      "name": "Ulun Danu Berata Temple (paket tiket masuk)",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 61,
+      "name": "The Blooms Garden",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 62,
+      "name": "Kebun Raya Bedugul",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 63,
+      "name": "Tanah Lot Temple",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 64,
+      "name": "Kecak Tanah Lot",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 65,
+      "name": "de Jukung Restaurant Tanah Lot",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 66,
+      "name": "Sunset Point Tanah Lot",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 67,
+      "name": "Melasti Kecak Dance",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 68,
+      "name": "Water Sport Tanjung Benoa",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 69,
+      "name": "3 Point Snorkling Nusa Penida",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 70,
+      "name": "Nusa Penida Tour",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 71,
+      "name": "Upside Down World Sanur",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 72,
+      "name": "Ayung River Rafting",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 73,
+      "name": "ATV Ubud",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 74,
+      "name": "Tegalalang Rice Terrace",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 75,
+      "name": "Swing Tegalalang Rice Terrace",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 76,
+      "name": "VW Safari Ubud",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 77,
+      "name": "Penglipuran Village",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 78,
+      "name": "O Club by Ocolus Kintamani",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 79,
+      "name": "Barong Dance in Celuk",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 80,
+      "name": "Luna Moon Kintamani",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 81,
+      "name": "La Vista Kintamani",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 82,
+      "name": "Jeep Trekking in Batur Kintamani",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 83,
+      "name": "Tirta Gangga",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 84,
+      "name": "Stargazing by Astro Bali",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 85,
+      "name": "Wisata Agro Wonosari",
+      "area2025": "Jawa Timur",
+      "exactCandidates": [
+        {
+          "destinationId": 88,
+          "merchantId": 63,
+          "name": "Wisata Agro Wonosari",
+          "city": "Jawa Timur",
+          "status": "published"
+        }
+      ],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 86,
+      "name": "Ujung Kulon Banten",
+      "area2025": "Banten",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 87,
+      "name": "Open Trip Derawan",
+      "area2025": "Kalimantan Timur",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 88,
+      "name": "Off Road, Rafting, Trekking Bogor",
+      "area2025": "Jawa Barat",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 89,
+      "name": "Off Road, Rafting Bandung",
+      "area2025": "Jawa Barat",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 90,
+      "name": "Off Road Garut",
+      "area2025": "Jawa Barat",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 91,
+      "name": "Rafting Sukabumi",
+      "area2025": "Jawa Barat",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 92,
+      "name": "Wisata Jeep Malang",
+      "area2025": "Jawa Barat",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 93,
+      "name": "Open Trip Pulau Karimunjawa",
+      "area2025": "Jawa Tengah",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 94,
+      "name": "Open Trip Bromo, Jeep Bromo, Off Road Bromo",
+      "area2025": "Jawa Timur",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 95,
+      "name": "Off Road, Jeep Wisata, VW Safari Yogyakarta",
+      "area2025": "Jogja",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 96,
+      "name": "Open Trip Pahawang",
+      "area2025": "Lampung",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 97,
+      "name": "Open Trip Pangandaran",
+      "area2025": "Jawa Barat",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 98,
+      "name": "Open Trip Pulau Seribu",
+      "area2025": "Jakarta",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 99,
+      "name": "Oasis Centre Arena (Jakarta) by OCA Group",
+      "area2025": "Jawa Barat",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 100,
+      "name": "Gardenice Rink (Bandung) by OCA Group",
+      "area2025": "Jawa Barat",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 101,
+      "name": "Bali Ice Skating Arena (Bali) by OCA Group",
+      "area2025": "Jawa Barat",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 102,
+      "name": "SKA Ice Skating Rink (Pekanbaru) by OCA Group",
+      "area2025": "Jawa Barat",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 103,
+      "name": "OPI Ice Skating Arena (Palembang) by OCA Group",
+      "area2025": "Jawa Barat",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 104,
+      "name": "Tentrem on Ice (Semarang) by OCA Group",
+      "area2025": "Jawa Barat",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 105,
+      "name": "SCH Ice Skating Arena (Sleman) by OCA Group",
+      "area2025": "Jawa Barat",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 106,
+      "name": "Batam Ice Skating Arena (Batam) by OCA Group",
+      "area2025": "Jawa Barat",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 107,
+      "name": "Medan Ice Skating Arena (Medan) by OCA Group",
+      "area2025": "Jawa Barat",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 108,
+      "name": "MSquare Ice Skating Arena (Surabaya – Maspion Square) by OCA Group",
+      "area2025": "Jawa Barat",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 109,
+      "name": "OCA Ice Skating Arena (Surabaya – Tunjungan Plaza) by OCA Group",
+      "area2025": "Jawa Barat",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 110,
+      "name": "Treasure Bay Bintan",
+      "area2025": "Riau",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    },
+    {
+      "legacyId": 111,
+      "name": "Gajah Putih",
+      "area2025": "Bali",
+      "exactCandidates": [],
+      "decision": "MANAGER_REVIEW_REQUIRED"
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+.technology-page {
+  --tech-paper: #f9f6fd;
+  --tech-plum: #2b123d;
+  --tech-violet: #6638bd;
+  background: var(--tech-paper);
+  color: var(--tech-plum);
+  font-family: Poppins, sans-serif;
+}
+
+.technology-page > .tech-nav {
+  position: absolute;
+  inset: 0 0 auto;
+  height: auto;
+  border: 0;
+  background: transparent;
+}
+
+.tech-nav .nav-inner {
+  min-height: 54px;
+  width: min(1040px, calc(100% - 48px));
+  margin: 16px auto 0;
+  padding: 0 clamp(18px, 3vw, 32px);
+  border: 1px solid #ffffffc9;
+  border-radius: 999px;
+  background: #faf8ffed;
+  box-shadow: 0 10px 24px #57359915;
+}
+
+.tech-nav .logo {
+  display: block;
+  width: clamp(112px, 13vw, 158px);
+}
+
+.tech-nav .links {
+  flex: 1;
+  justify-content: space-evenly;
+  gap: clamp(10px, 1.6vw, 22px);
+  color: var(--tech-plum);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.tech-nav .links a.current {
+  color: #6233bd;
+  font-weight: 700;
+}
+
+.tech-hero {
+  overflow: hidden;
+  background:
+    repeating-radial-gradient(ellipse at 50% 101%, transparent 0 69px, #9578d514 70px 71px, transparent 72px 95px),
+    radial-gradient(ellipse at 50% 40%, #f9f4ff 0%, #f0e9fb 29%, transparent 67%),
+    linear-gradient(180deg, #eae0fc, #ccb9f5 62%, var(--tech-paper));
+  padding-top: clamp(88px, 9vw, 116px);
+  text-align: center;
+}
+
+.tech-hero-copy {
+  position: relative;
+  z-index: 1;
+}
+
+.tech-hero h1 {
+  margin: 0;
+  color: #201727;
+  font-size: clamp(24px, 3.35vw, 42px);
+  line-height: 1.1;
+  letter-spacing: -.045em;
+  text-wrap: balance;
+}
+
+.tech-hero p {
+  margin: 10px auto 16px;
+  max-width: 650px;
+  color: #49394f;
+  font-size: clamp(13px, 1.35vw, 16px);
+  line-height: 1.5;
+  text-wrap: balance;
+}
+
+.tech-whatsapp {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 9px 17px;
+  border-radius: 999px;
+  background: #ffd82c;
+  color: #24162e;
+  font-size: clamp(12px, 1.2vw, 15px);
+  font-weight: 700;
+}
+
+.tech-whatsapp:hover {
+  background: #ffe56b;
+}
+
+.tech-whatsapp:focus-visible,
+.tech-nav :is(a, button):focus-visible {
+  outline: 2px solid #7541da;
+  outline-offset: 4px;
+}
+
+.tech-whatsapp svg {
+  flex: none;
+  width: 1.4em;
+  height: 1.4em;
+}
+
+.tech-lineup {
+  display: block;
+  width: min(calc(100% - 32px), 790px);
+  height: auto;
+  margin: 10px auto 0;
+  mask-image: linear-gradient(to right, transparent, #000 12% 88%, transparent),
+    linear-gradient(to bottom, transparent, #000 5% 89%, transparent);
+  mask-composite: intersect;
+}
+
+.tech-section {
+  width: min(980px, calc(100% - 40px));
+  padding: clamp(17px, 2.35vw, 28px) 0;
+  text-align: center;
+}
+
+.tech-section h2,
+.tech-consultation h2 {
+  margin: 0 0 16px;
+  font-size: clamp(21px, 2.65vw, 32px);
+  line-height: 1.15;
+  letter-spacing: -.04em;
+  text-wrap: balance;
+}
+
+.tech-devices,
+.tech-journey {
+  display: grid;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.tech-devices {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(8px, 1.25vw, 14px);
+}
+
+.tech-devices li {
+  display: flex;
+  gap: clamp(10px, 1.25vw, 15px);
+  align-items: center;
+  min-width: 0;
+  padding: clamp(10px, 1.5vw, 17px);
+  border-radius: 15px;
+  background: #eee6fa;
+  text-align: left;
+}
+
+.tech-devices h3 {
+  margin: 0 0 3px;
+  font-size: clamp(14px, 1.5vw, 18px);
+  line-height: 1.2;
+  letter-spacing: -.02em;
+}
+
+.tech-devices p {
+  margin: 0;
+  color: #4d3b5c;
+  font-size: clamp(12px, 1.1vw, 14px);
+  line-height: 1.4;
+}
+
+.tech-device-icon,
+.tech-journey-icon {
+  display: grid;
+  flex: none;
+  place-items: center;
+  color: var(--tech-violet);
+}
+
+.tech-device-icon svg {
+  width: clamp(27px, 3.5vw, 40px);
+  height: auto;
+  fill: #d8c5fa;
+}
+
+.tech-journey {
+  --journey-icon-size: clamp(40px, 5.5vw, 66px);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.tech-journey li {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: 9px;
+  font-size: clamp(11px, 1.25vw, 15px);
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.tech-journey li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: calc(var(--journey-icon-size) / 2 - 1px);
+  left: 93%;
+  width: clamp(9px, 1.7vw, 21px);
+  height: 8px;
+  border-top: 2px solid #9264e7;
+  transform: translateY(2px);
+}
+
+.tech-journey li:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  top: calc(var(--journey-icon-size) / 2 - 3px);
+  left: calc(93% + clamp(4px, 1.2vw, 16px));
+  width: 8px;
+  height: 8px;
+  border-top: 2px solid #9264e7;
+  border-right: 2px solid #9264e7;
+  transform: rotate(45deg);
+}
+
+.tech-journey-icon {
+  width: var(--journey-icon-size);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #ebe1fa;
+}
+
+.tech-journey-icon svg {
+  width: 49%;
+  height: auto;
+}
+
+.tech-consultation {
+  width: min(1040px, calc(100% - 40px));
+  margin: 8px auto clamp(20px, 3vw, 38px);
+  padding: clamp(20px, 3vw, 34px) 0;
+  border-radius: clamp(20px, 4vw, 40px);
+  background:
+    radial-gradient(ellipse at 105% 100%, #a356cf 0, transparent 43%),
+    radial-gradient(ellipse at -5% 5%, #8245aa 0, transparent 47%),
+    linear-gradient(115deg, #46225b, #321442 60%, #56276f);
+  color: white;
+  text-align: center;
+}
+
+.tech-consultation h2 {
+  font-size: clamp(20px, 2.4vw, 29px);
+}
+
+@media (max-width: 700px) {
+  .tech-nav .nav-inner {
+    min-height: 51px;
+    width: calc(100% - 28px);
+    margin-top: 12px;
+  }
+
+  .tech-nav .hamb {
+    width: 35px;
+    height: 35px;
+    font-size: 16px;
+  }
+
+  .tech-nav .links.open {
+    top: calc(100% + 7px);
+    left: 14px;
+    right: 14px;
+    max-height: 72vh;
+    overflow: auto;
+    border: 1px solid #e2d6f4;
+    border-radius: 17px;
+    background: #faf8ff;
+  }
+
+  .tech-devices {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .tech-consultation .wrap {
+    width: calc(100% - 28px);
+  }
+}
